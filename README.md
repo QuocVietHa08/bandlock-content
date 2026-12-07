@@ -34,6 +34,8 @@ The app fetches `manifest.json` from `https://raw.githubusercontent.com/QuocViet
 
 `node scripts/import-kaggle-reading.mjs <folder>` turns the Kaggle reading set (download and unzip it first) into `packs/reading-kaggle-*.json`, replacing the previous import. Run `node scripts/build.mjs` afterwards. New kinds it adds: `ynng` (Yes / No / Not Given) and `mcq` (multiple choice); app versions that don't know a kind still show it, with a plain label.
 
+`node scripts/import-word-atlas.mjs <word-atlas.json>` makes vocabulary questions from [Word Atlas](https://github.com/designfuchen/word-atlas) (`data/word-atlas.json` in that repo) into `packs/vocab-wordatlas-*.json`: definition, synonym, word in context and word form. New kinds: `synonym` and `context`.
+
 ## Sources
 
 See [CREDITS.md](CREDITS.md). Only add material whose licence allows use in a commercial app, and record its source and licence there.
