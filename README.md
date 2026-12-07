@@ -8,6 +8,7 @@ IELTS practice questions and tasks for BandLock, a macOS focus app. The app ship
 manifest.json        generated: pack list with sha256, size and count
 packs/*.json         one file per pack
 scripts/build.mjs    validates every pack and writes manifest.json
+scripts/import-*.mjs converters for outside datasets (raw downloads are not committed)
 ```
 
 A pack is one of two types, detected from its keys:
@@ -28,6 +29,10 @@ CI runs `node scripts/build.mjs --check` on every push and fails if a pack is in
 ## How the app reads it
 
 The app fetches `manifest.json` from `https://raw.githubusercontent.com/QuocVietHa08/bandlock-content/main/` at most twice a day, downloads only packs whose sha256 changed, checks each file's hash and format, and keeps them in its data folder. Questions with the same id as a bundled one replace it. If the network is down it keeps using the last good copy.
+
+## Importing a dataset
+
+`node scripts/import-kaggle-reading.mjs <folder>` turns the Kaggle reading set (download and unzip it first) into `packs/reading-kaggle-*.json`, replacing the previous import. Run `node scripts/build.mjs` afterwards. New kinds it adds: `ynng` (Yes / No / Not Given) and `mcq` (multiple choice); app versions that don't know a kind still show it, with a plain label.
 
 ## Sources
 

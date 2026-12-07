@@ -1,7 +1,7 @@
 {
   "format": 1,
-  "version": 1,
-  "updated": "2026-12-07T06:13:54.343Z",
+  "version": 2,
+  "updated": "2026-12-07T06:29:43.165Z",
   "packs": [
     {
       "id": "core-items",
@@ -18,6 +18,78 @@
       "sha256": "4b70f95d65e1e748ee7582b3cc023493290f15a2c74b3935d89649bff7929a47",
       "bytes": 7175,
       "count": 15
+    },
+    {
+      "id": "reading-kaggle-01",
+      "type": "items",
+      "path": "packs/reading-kaggle-01.json",
+      "sha256": "1caee38930ef7fe6c78041eea65c9560871deb71de85317603743be2cf942c5a",
+      "bytes": 1501042,
+      "count": 1093
+    },
+    {
+      "id": "reading-kaggle-02",
+      "type": "items",
+      "path": "packs/reading-kaggle-02.json",
+      "sha256": "22dd459d9077c2701ae148c9a77672bf300aef1d28922dd99bdb31463efae726",
+      "bytes": 1499903,
+      "count": 1060
+    },
+    {
+      "id": "reading-kaggle-03",
+      "type": "items",
+      "path": "packs/reading-kaggle-03.json",
+      "sha256": "7028873582c9b5fcf985066915393356926f1f47f54d7d0c2d712c7260d6e01f",
+      "bytes": 1500224,
+      "count": 1050
+    },
+    {
+      "id": "reading-kaggle-04",
+      "type": "items",
+      "path": "packs/reading-kaggle-04.json",
+      "sha256": "05bdbc4d30bade6e7a69d722f22924270f639b5474a07c89edfee70dd6154a3c",
+      "bytes": 1500642,
+      "count": 1052
+    },
+    {
+      "id": "reading-kaggle-05",
+      "type": "items",
+      "path": "packs/reading-kaggle-05.json",
+      "sha256": "ab9397678896214437d057151c1818d42e3ca1fd015a1ed0386a37322d227d58",
+      "bytes": 1500772,
+      "count": 1062
+    },
+    {
+      "id": "reading-kaggle-06",
+      "type": "items",
+      "path": "packs/reading-kaggle-06.json",
+      "sha256": "5b860d4abf12f746ff48171f3fa7395f02cbffa0a8548f04be4d30bec407e382",
+      "bytes": 1500759,
+      "count": 1055
+    },
+    {
+      "id": "reading-kaggle-07",
+      "type": "items",
+      "path": "packs/reading-kaggle-07.json",
+      "sha256": "6244ce149adac00e05e51d56ea0b25dd6fdec9015678cb91578f3478e9ba89c8",
+      "bytes": 1500333,
+      "count": 1059
+    },
+    {
+      "id": "reading-kaggle-08",
+      "type": "items",
+      "path": "packs/reading-kaggle-08.json",
+      "sha256": "76a9b8f7ac9d744e289b346d8ce869edeb111b035f71986dc27ad26d01996638",
+      "bytes": 1500468,
+      "count": 1066
+    },
+    {
+      "id": "reading-kaggle-09",
+      "type": "items",
+      "path": "packs/reading-kaggle-09.json",
+      "sha256": "91b8abfbb6cf43e1ed4b8db7133bfe5f016c976851120f2399570c5685f4a0f7",
+      "bytes": 516438,
+      "count": 361
     }
   ]
 }

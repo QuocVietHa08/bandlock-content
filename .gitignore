@@ -1,0 +1,5 @@
+# Raw dataset downloads
+*.zip
+*.jsonl
+raw/
+.DS_Store
