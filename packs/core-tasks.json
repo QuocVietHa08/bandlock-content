@@ -1,0 +1,157 @@
+{
+  "writing": [
+    {
+      "id": "w-para-001",
+      "kind": "paraphrase",
+      "band": 6,
+      "topic": "education",
+      "instruction": "Rewrite the sentence in your own words. Keep the meaning, change the words and structure.",
+      "source": "Many students find it difficult to concentrate when they study at home.",
+      "minWords": 8,
+      "model": "A large number of learners struggle to focus when studying at home.",
+      "tips": ["Swap key words for synonyms: difficult → struggle, concentrate → focus.", "Change the structure: “find it difficult to” → “struggle to”."]
+    },
+    {
+      "id": "w-para-002",
+      "kind": "paraphrase",
+      "band": 6.5,
+      "topic": "environment",
+      "instruction": "Rewrite the sentence in your own words. Keep the meaning, change the words and structure.",
+      "source": "The number of cars in cities has increased sharply over the last decade.",
+      "minWords": 8,
+      "model": "Over the past ten years, there has been a steep rise in urban car ownership.",
+      "tips": ["Turn the verb into a noun phrase: has increased sharply → a steep rise.", "Move the time phrase to the front."]
+    },
+    {
+      "id": "w-para-003",
+      "kind": "paraphrase",
+      "band": 7,
+      "topic": "technology",
+      "instruction": "Rewrite the sentence in your own words. Keep the meaning, change the words and structure.",
+      "source": "Some people believe that technology has made our lives more complicated.",
+      "minWords": 8,
+      "model": "It is argued by some that technological progress has added complexity to everyday life.",
+      "tips": ["Use an impersonal opener: “It is argued by some that…”.", "Change the word class: complicated → complexity."]
+    },
+    {
+      "id": "w-combine-001",
+      "kind": "combine",
+      "band": 6,
+      "topic": "work",
+      "instruction": "Join the two sentences into one, using a linking word such as although, whereas or because.",
+      "source": "Working from home saves time. It can make people feel isolated.",
+      "minWords": 9,
+      "model": "Although working from home saves time, it can make people feel isolated.",
+      "tips": ["“Although” shows contrast inside one sentence.", "Don’t use “but” together with “although”."]
+    },
+    {
+      "id": "w-combine-002",
+      "kind": "combine",
+      "band": 7,
+      "topic": "health",
+      "instruction": "Join the two sentences into one, using a linking word such as although, whereas or because.",
+      "source": "Fast food is cheap and convenient. Its popularity has grown among young people.",
+      "minWords": 10,
+      "model": "Because fast food is cheap and convenient, its popularity has grown among young people.",
+      "tips": ["“Because” or “Since” shows the cause.", "Try a participle for band 7+: “Being cheap and convenient, fast food…”."]
+    },
+    {
+      "id": "w-data-001",
+      "kind": "data",
+      "band": 6.5,
+      "topic": "Task 1",
+      "instruction": "Write one Task 1 sentence that describes this data. Use a precise verb and include the numbers.",
+      "source": "Coffee sales: 2015 = 20 million cups, 2020 = 35 million cups.",
+      "minWords": 12,
+      "model": "Coffee sales rose significantly from 20 million cups in 2015 to 35 million cups in 2020.",
+      "tips": ["Pattern: subject + verb + adverb + from X to Y.", "Use a trend verb: rose, climbed, increased."]
+    },
+    {
+      "id": "w-data-002",
+      "kind": "data",
+      "band": 7,
+      "topic": "Task 1",
+      "instruction": "Write one Task 1 sentence that describes this data. Use a precise verb and include the numbers.",
+      "source": "Share of people cycling to work: 2010 = 12%, 2020 = 6%.",
+      "minWords": 12,
+      "model": "The proportion of commuters who cycled to work halved, falling from 12% in 2010 to 6% in 2020.",
+      "tips": ["“Halved” states the change in one word.", "Say “proportion” or “share” for percentages, not “number”."]
+    },
+    {
+      "id": "w-opinion-001",
+      "kind": "opinion",
+      "band": 7,
+      "topic": "society",
+      "instruction": "Write a Task 2 topic sentence that gives your view on the statement.",
+      "source": "Governments should spend more money on public transport than on roads.",
+      "minWords": 15,
+      "model": "In my view, investing in public transport rather than roads would reduce congestion and pollution more effectively.",
+      "tips": ["Give a clear position in the first words.", "Add one reason so the sentence controls the paragraph."]
+    }
+  ],
+  "speaking": [
+    {
+      "id": "s-p1-001",
+      "part": 1,
+      "band": 6,
+      "topic": "Hometown",
+      "question": "What do you like most about your hometown?",
+      "ideas": ["A place you often go", "The people or the food", "How it has changed"],
+      "phrases": ["What I like most is…", "It’s known for…", "One thing that stands out is…"]
+    },
+    {
+      "id": "s-p1-002",
+      "part": 1,
+      "band": 6,
+      "topic": "Study",
+      "question": "Do you prefer studying in the morning or in the evening? Why?",
+      "ideas": ["When you feel most alert", "Your daily routine", "An example from last week"],
+      "phrases": ["I tend to…", "I’m more productive when…", "For example, …"]
+    },
+    {
+      "id": "s-p1-003",
+      "part": 1,
+      "band": 6.5,
+      "topic": "Technology",
+      "question": "How much time do you spend on your phone each day?",
+      "ideas": ["What you use it for", "Whether it is too much", "How you try to cut down"],
+      "phrases": ["Roughly…", "To be honest, …", "I’ve been trying to…"]
+    },
+    {
+      "id": "s-p1-004",
+      "part": 1,
+      "band": 6.5,
+      "topic": "Free time",
+      "question": "What do you usually do at the weekend?",
+      "ideas": ["A regular activity", "Who you spend it with", "Something you’d like to try"],
+      "phrases": ["Most weekends, I…", "If I have time, I…", "I’ve always wanted to…"]
+    },
+    {
+      "id": "s-p1-005",
+      "part": 1,
+      "band": 7,
+      "topic": "Reading",
+      "question": "Did you read a lot when you were a child?",
+      "ideas": ["What kind of books", "Who encouraged you", "How your reading has changed"],
+      "phrases": ["As a child, I used to…", "Looking back, …", "These days, I’m more into…"]
+    },
+    {
+      "id": "s-p1-006",
+      "part": 1,
+      "band": 7,
+      "topic": "Environment",
+      "question": "Is there anything you do to protect the environment?",
+      "ideas": ["Recycling or saving energy", "How you travel", "Something you could do better"],
+      "phrases": ["I make a point of…", "I try to avoid…", "I could probably do more to…"]
+    },
+    {
+      "id": "s-p2-001",
+      "part": 2,
+      "band": 7,
+      "topic": "A skill",
+      "question": "Describe a skill you learned that took a long time. Say what it was, how you learned it and how you felt.",
+      "ideas": ["What the skill was", "How you practised", "Why it took so long", "How you feel now"],
+      "phrases": ["I’d like to talk about…", "At first, I found it…", "What helped most was…"]
+    }
+  ]
+}

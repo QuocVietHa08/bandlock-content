@@ -1,0 +1,23 @@
+{
+  "format": 1,
+  "version": 1,
+  "updated": "2026-12-07T06:13:54.343Z",
+  "packs": [
+    {
+      "id": "core-items",
+      "type": "items",
+      "path": "packs/core-items.json",
+      "sha256": "d6bf6fbea52ad7bef2a6dc093e5e84cd07894bb31373120bac6452f945f6db90",
+      "bytes": 10902,
+      "count": 22
+    },
+    {
+      "id": "core-tasks",
+      "type": "tasks",
+      "path": "packs/core-tasks.json",
+      "sha256": "4b70f95d65e1e748ee7582b3cc023493290f15a2c74b3935d89649bff7929a47",
+      "bytes": 7175,
+      "count": 15
+    }
+  ]
+}

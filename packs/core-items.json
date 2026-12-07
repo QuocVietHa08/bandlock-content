@@ -1,0 +1,369 @@
+{
+  "skills": [
+    "vocabulary",
+    "grammar",
+    "reading"
+  ],
+  "kinds": {
+    "meaning": "vocabulary",
+    "collocation": "vocabulary",
+    "wordForm": "vocabulary",
+    "errorSpot": "grammar",
+    "tense": "grammar",
+    "tfng": "reading"
+  },
+  "items": [
+    {
+      "id": "v-meaning-001",
+      "skill": "vocabulary",
+      "kind": "meaning",
+      "band": 6,
+      "topic": "research",
+      "prompt": "The study aims to “assess” the impact of noise on sleep. “Assess” is closest in meaning to:",
+      "choices": [
+        "evaluate",
+        "ignore",
+        "increase",
+        "describe"
+      ],
+      "answer": 0,
+      "explanation": "To assess is to judge or evaluate the size, quality or importance of something."
+    },
+    {
+      "id": "v-meaning-002",
+      "skill": "vocabulary",
+      "kind": "meaning",
+      "band": 6.5,
+      "topic": "economy",
+      "prompt": "Prices remained “stable” throughout the decade. “Stable” means:",
+      "choices": [
+        "rising quickly",
+        "not changing much",
+        "falling sharply",
+        "difficult to measure"
+      ],
+      "answer": 1,
+      "explanation": "Stable means steady and not likely to change suddenly, a key word for Task 1 trend descriptions."
+    },
+    {
+      "id": "v-meaning-003",
+      "skill": "vocabulary",
+      "kind": "meaning",
+      "band": 7,
+      "topic": "environment",
+      "prompt": "Deforestation may “exacerbate” flooding in the region. “Exacerbate” means:",
+      "choices": [
+        "prevent",
+        "measure",
+        "make worse",
+        "explain"
+      ],
+      "answer": 2,
+      "explanation": "To exacerbate a problem is to make it worse."
+    },
+    {
+      "id": "v-meaning-004",
+      "skill": "vocabulary",
+      "kind": "meaning",
+      "band": 7.5,
+      "topic": "society",
+      "prompt": "The policy had a “detrimental” effect on rural schools. “Detrimental” means:",
+      "choices": [
+        "harmful",
+        "temporary",
+        "positive",
+        "unexpected"
+      ],
+      "answer": 0,
+      "explanation": "Detrimental means causing harm or damage."
+    },
+    {
+      "id": "v-colloc-001",
+      "skill": "vocabulary",
+      "kind": "collocation",
+      "band": 6,
+      "topic": "research",
+      "prompt": "Researchers ___ a conclusion from the data.",
+      "choices": [
+        "drew",
+        "made up",
+        "took",
+        "did"
+      ],
+      "answer": 0,
+      "explanation": "The natural collocation is “draw a conclusion”."
+    },
+    {
+      "id": "v-colloc-002",
+      "skill": "vocabulary",
+      "kind": "collocation",
+      "band": 6.5,
+      "topic": "society",
+      "prompt": "Governments should ___ measures to reduce traffic.",
+      "choices": [
+        "do",
+        "take",
+        "make",
+        "give"
+      ],
+      "answer": 1,
+      "explanation": "“Take measures” or “take steps” is the standard academic collocation."
+    },
+    {
+      "id": "v-colloc-003",
+      "skill": "vocabulary",
+      "kind": "collocation",
+      "band": 7,
+      "topic": "environment",
+      "prompt": "Burning coal makes a ___ contribution to air pollution.",
+      "choices": [
+        "deep",
+        "heavy",
+        "significant",
+        "tall"
+      ],
+      "answer": 2,
+      "explanation": "“Make a significant contribution” is the natural collocation; “deep”, “heavy” and “tall” do not combine with “contribution”."
+    },
+    {
+      "id": "v-colloc-004",
+      "skill": "vocabulary",
+      "kind": "collocation",
+      "band": 7.5,
+      "topic": "education",
+      "prompt": "Online courses have ___ a debate about the value of degrees.",
+      "choices": [
+        "sparked",
+        "grown",
+        "woken",
+        "lit"
+      ],
+      "answer": 0,
+      "explanation": "“Spark a debate” means cause a debate to start; “grow”, “wake” and “light” do not collocate with “debate”."
+    },
+    {
+      "id": "v-form-001",
+      "skill": "vocabulary",
+      "kind": "wordForm",
+      "band": 6,
+      "topic": "economy",
+      "prompt": "The country experienced rapid ___ growth.",
+      "choices": [
+        "economy",
+        "economic",
+        "economical",
+        "economically"
+      ],
+      "answer": 1,
+      "explanation": "An adjective is needed before “growth”: economic (about the economy). Economical means cheap to run."
+    },
+    {
+      "id": "v-form-002",
+      "skill": "vocabulary",
+      "kind": "wordForm",
+      "band": 6.5,
+      "topic": "technology",
+      "prompt": "Smartphones have ___ changed how people communicate.",
+      "choices": [
+        "fundamental",
+        "fundamentally",
+        "fundamentals",
+        "fundament"
+      ],
+      "answer": 1,
+      "explanation": "An adverb modifies the verb “changed”: fundamentally."
+    },
+    {
+      "id": "v-form-003",
+      "skill": "vocabulary",
+      "kind": "wordForm",
+      "band": 7,
+      "topic": "health",
+      "prompt": "There is growing ___ that sugar harms long-term health.",
+      "choices": [
+        "evident",
+        "evidently",
+        "evidence",
+        "evidential"
+      ],
+      "answer": 2,
+      "explanation": "A noun is needed after “growing”: evidence (uncountable, no “an”)."
+    },
+    {
+      "id": "g-error-001",
+      "skill": "grammar",
+      "kind": "errorSpot",
+      "band": 6,
+      "topic": "society",
+      "prompt": "Which part has an error? “The number of cars (A) have increased (B) dramatically (C) since 2010 (D).”",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 1,
+      "explanation": "“The number of” takes a singular verb: the number of cars has increased."
+    },
+    {
+      "id": "g-error-002",
+      "skill": "grammar",
+      "kind": "errorSpot",
+      "band": 6.5,
+      "topic": "education",
+      "prompt": "Which part has an error? “Many students (A) are lack of (B) motivation (C) during exams (D).”",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 1,
+      "explanation": "“Lack” is a verb here: many students lack motivation. “Are lack of” is a common error."
+    },
+    {
+      "id": "g-error-003",
+      "skill": "grammar",
+      "kind": "errorSpot",
+      "band": 7,
+      "topic": "research",
+      "prompt": "Which part has an error? “The informations (A) collected (B) in the survey (C) proved reliable (D).”",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 0,
+      "explanation": "“Information” is uncountable, so it has no plural: the information collected in the survey proved reliable."
+    },
+    {
+      "id": "g-error-004",
+      "skill": "grammar",
+      "kind": "errorSpot",
+      "band": 7,
+      "topic": "technology",
+      "prompt": "Which part has an error? “Despite of (A) its high cost (B), solar power (C) is growing rapidly (D).”",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 0,
+      "explanation": "“Despite” is never followed by “of”: write “despite its high cost” or “in spite of its high cost”."
+    },
+    {
+      "id": "g-tense-001",
+      "skill": "grammar",
+      "kind": "tense",
+      "band": 6,
+      "topic": "economy",
+      "prompt": "Since 2015, unemployment ___ steadily.",
+      "choices": [
+        "falls",
+        "fell",
+        "has fallen",
+        "is falling"
+      ],
+      "answer": 2,
+      "explanation": "“Since” + a period continuing to now takes the present perfect: has fallen."
+    },
+    {
+      "id": "g-tense-002",
+      "skill": "grammar",
+      "kind": "tense",
+      "band": 6.5,
+      "topic": "economy",
+      "prompt": "In 1990, exports ___ a peak of 40%.",
+      "choices": [
+        "reach",
+        "reached",
+        "have reached",
+        "had been reaching"
+      ],
+      "answer": 1,
+      "explanation": "A finished past time (in 1990) takes the past simple: reached."
+    },
+    {
+      "id": "g-tense-003",
+      "skill": "grammar",
+      "kind": "tense",
+      "band": 7,
+      "topic": "environment",
+      "prompt": "By 2050, sea levels ___ by up to 30 cm, according to the forecast.",
+      "choices": [
+        "rise",
+        "will have risen",
+        "have risen",
+        "rose"
+      ],
+      "answer": 1,
+      "explanation": "“By + future time” takes the future perfect: will have risen."
+    },
+    {
+      "id": "r-tfng-001",
+      "skill": "reading",
+      "kind": "tfng",
+      "band": 6,
+      "topic": "environment",
+      "passage": "Urban gardens have spread across many European cities since 2000. Most are run by volunteers, and a few receive funding from local councils.",
+      "prompt": "Statement: All urban gardens in Europe are funded by local councils.",
+      "choices": [
+        "True",
+        "False",
+        "Not Given"
+      ],
+      "answer": 1,
+      "explanation": "False: the passage says only “a few” receive council funding, which contradicts “all”."
+    },
+    {
+      "id": "r-tfng-002",
+      "skill": "reading",
+      "kind": "tfng",
+      "band": 6.5,
+      "topic": "environment",
+      "passage": "Urban gardens have spread across many European cities since 2000. Most are run by volunteers, and a few receive funding from local councils.",
+      "prompt": "Statement: Urban gardens improve the mental health of volunteers.",
+      "choices": [
+        "True",
+        "False",
+        "Not Given"
+      ],
+      "answer": 2,
+      "explanation": "Not Given: the passage does not mention mental health at all."
+    },
+    {
+      "id": "r-tfng-003",
+      "skill": "reading",
+      "kind": "tfng",
+      "band": 7,
+      "topic": "technology",
+      "passage": "The first commercial e-readers appeared in the late 1990s, but they sold poorly. Sales rose sharply only after 2007, when cheaper devices with longer battery life were released.",
+      "prompt": "Statement: Early e-readers were commercially unsuccessful.",
+      "choices": [
+        "True",
+        "False",
+        "Not Given"
+      ],
+      "answer": 0,
+      "explanation": "True: “sold poorly” matches “commercially unsuccessful”, a paraphrase."
+    },
+    {
+      "id": "r-tfng-004",
+      "skill": "reading",
+      "kind": "tfng",
+      "band": 7.5,
+      "topic": "technology",
+      "passage": "The first commercial e-readers appeared in the late 1990s, but they sold poorly. Sales rose sharply only after 2007, when cheaper devices with longer battery life were released.",
+      "prompt": "Statement: Battery life was the main reason e-reader sales increased after 2007.",
+      "choices": [
+        "True",
+        "False",
+        "Not Given"
+      ],
+      "answer": 2,
+      "explanation": "Not Given: price and battery life are both mentioned, but neither is called the main reason."
+    }
+  ]
+}
