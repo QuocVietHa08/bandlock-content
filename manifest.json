@@ -1,7 +1,7 @@
 {
   "format": 1,
-  "version": 4,
-  "updated": "2026-12-07T06:49:28.918Z",
+  "version": 5,
+  "updated": "2026-12-10T14:05:50.284Z",
   "packs": [
     {
       "id": "core-items",
@@ -18,6 +18,14 @@
       "sha256": "4b70f95d65e1e748ee7582b3cc023493290f15a2c74b3935d89649bff7929a47",
       "bytes": 7175,
       "count": 15
+    },
+    {
+      "id": "grammar-cozylingo-01",
+      "type": "items",
+      "path": "packs/grammar-cozylingo-01.json",
+      "sha256": "8de7b132acb5b35918dd4d8dcbee94d86f0337581178fb3aab368350d7f73cc1",
+      "bytes": 289562,
+      "count": 917
     },
     {
       "id": "reading-kaggle-01",

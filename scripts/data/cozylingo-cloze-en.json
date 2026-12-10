@@ -1,0 +1,4062 @@
+{
+ "tenses-001": {
+  "en": "“She” is third person singular, so the present simple verb takes -es: “goes”.",
+  "flag": null
+ },
+ "tenses-002": {
+  "en": "“They” is plural, so the present simple uses the base form: “play”, not “plays”.",
+  "flag": null
+ },
+ "tenses-003": {
+  "en": "With “I”, the present simple uses the base form “drink” for a daily habit; “drinks” is only for he/she/it.",
+  "flag": null
+ },
+ "tenses-004": {
+  "en": "“Look!” shows the action is happening right now, so use the present continuous (be + -ing): “is crying”.",
+  "flag": null
+ },
+ "tenses-005": {
+  "en": "“At the moment” signals an action in progress now, so use the present continuous: “is watching”.",
+  "flag": null
+ },
+ "tenses-006": {
+  "en": "“My sister” is third person singular, so the present simple verb adds -s: “works”.",
+  "flag": null
+ },
+ "tenses-007": {
+  "en": "“Last night” is a finished past time, so use the past simple: “went”.",
+  "flag": null
+ },
+ "tenses-008": {
+  "en": "“Yesterday” refers to the past, so the verb is in the past simple: “finished”.",
+  "flag": null
+ },
+ "tenses-009": {
+  "en": "The plural subject “they” takes “are”, and “now” signals the present tense.",
+  "flag": null
+ },
+ "tenses-010": {
+  "en": "In “there is/are”, the verb agrees with the following noun; “a book” is singular, so use “is”.",
+  "flag": null
+ },
+ "tenses-011": {
+  "en": "Present simple questions with “you” begin with the auxiliary “Do”.",
+  "flag": null
+ },
+ "tenses-012": {
+  "en": "With third person singular “he”, present simple questions use “Does” followed by the base verb “live”.",
+  "flag": null
+ },
+ "tenses-013": {
+  "en": "“Twice a day” describes a habit, so use the present simple; with “I” the verb is the base form “brush”.",
+  "flag": null
+ },
+ "tenses-014": {
+  "en": "General truths use the present simple; “the sun” is singular, so the verb adds -s: “rises”.",
+  "flag": null
+ },
+ "tenses-015": {
+  "en": "“It” is the subject for weather, and the present continuous is “is raining”.",
+  "flag": null
+ },
+ "tenses-016": {
+  "en": "“Since” + a point in time describes a situation from the past up to now, so use the present perfect: “have lived”.",
+  "flag": null
+ },
+ "tenses-017": {
+  "en": "The present perfect is “has/have” + past participle; singular “she” takes “has”.",
+  "flag": null
+ },
+ "tenses-018": {
+  "en": "“For” + a period lasting up to now requires the present perfect: “have been married for ten years”.",
+  "flag": null
+ },
+ "tenses-019": {
+  "en": "The past continuous “were having” describes an action already in progress at a past moment (when I arrived).",
+  "flag": null
+ },
+ "tenses-020": {
+  "en": "“While” introduces the longer background action in the past continuous (“was cooking”); “rang” is the short interrupting action.",
+  "flag": null
+ },
+ "tenses-021": {
+  "en": "The past perfect “had lost” shows the loss happened before the past moment of not being able to open the door.",
+  "flag": "Past simple “lost” is also fully correct: “I lost my keys, so I couldn't open the door.”"
+ },
+ "tenses-022": {
+  "en": "With “by the time” + past simple, the main clause uses the past perfect for the earlier event: “had started”.",
+  "flag": null
+ },
+ "tenses-023": {
+  "en": "Use “be going to” for predictions based on present evidence, such as dark clouds.",
+  "flag": null
+ },
+ "tenses-024": {
+  "en": "Use “will” for promises and spontaneous decisions: “I will call you tomorrow, I promise.”",
+  "flag": null
+ },
+ "tenses-025": {
+  "en": "Timetabled future events use the present simple: “The train leaves at 8:30.”",
+  "flag": null
+ },
+ "tenses-026": {
+  "en": "“Last week” is a specific finished past time, so use the past simple “broke”, not the present perfect.",
+  "flag": null
+ },
+ "tenses-027": {
+  "en": "“Never been” is the present perfect; with “I” the auxiliary is “have”.",
+  "flag": null
+ },
+ "tenses-028": {
+  "en": "“For five years” with a situation continuing to now requires the present perfect: “has worked”.",
+  "flag": null
+ },
+ "tenses-029": {
+  "en": "The past continuous “were having” describes an ongoing action interrupted by a sudden event (the lights went out).",
+  "flag": null
+ },
+ "tenses-030": {
+  "en": "“Last weekend” needs a past simple question: “did” + base verb “do”.",
+  "flag": null
+ },
+ "tenses-031": {
+  "en": "“The children” is plural, so the present continuous uses “are”.",
+  "flag": null
+ },
+ "tenses-032": {
+  "en": "“Every day” describes a routine, so use the present simple: “do”.",
+  "flag": null
+ },
+ "tenses-033": {
+  "en": "The present continuous is used for fixed personal arrangements in the future: “is flying to Paris next month”.",
+  "flag": null
+ },
+ "tenses-034": {
+  "en": "“Since childhood” describes a state continuing to now, so use the present perfect “have known”; “know” is a stative verb, so not “are knowing”.",
+  "flag": null
+ },
+ "tenses-035": {
+  "en": "After “wish”, an unreal present situation uses the past simple: “I wish I had more time.”",
+  "flag": null
+ },
+ "tenses-036": {
+  "en": "“By” + a future time shows completion before that point, so use the future perfect: “will have finished”.",
+  "flag": null
+ },
+ "tenses-037": {
+  "en": "The past perfect continuous “had been studying” shows an action continuing up to a past moment (when I called).",
+  "flag": null
+ },
+ "tenses-038": {
+  "en": "An action in progress at a specific future moment uses the future continuous: “will be lying”.",
+  "flag": null
+ },
+ "tenses-039": {
+  "en": "With “by the time” + past simple, the earlier completed action takes the past perfect: “had written”.",
+  "flag": null
+ },
+ "tenses-040": {
+  "en": "The present perfect “have read” expresses experience and number of times up to now.",
+  "flag": null
+ },
+ "tenses-041": {
+  "en": "The longer action interrupted by “when she came home” uses the past continuous: “was watching”.",
+  "flag": null
+ },
+ "tenses-042": {
+  "en": "Scheduled events such as meetings can use the present simple for the future: “starts”.",
+  "flag": null
+ },
+ "tenses-043": {
+  "en": "The past perfect “had lived” shows the state happened before another past action (moving here).",
+  "flag": "Past simple “lived” is also fully correct; “before” already makes the sequence clear."
+ },
+ "tenses-044": {
+  "en": "An action in progress at a specific future time (eight o'clock) uses the future continuous: “will be having”.",
+  "flag": null
+ },
+ "tenses-045": {
+  "en": "“Since” + a past point with an activity still continuing uses the present perfect continuous: “has been working”.",
+  "flag": null
+ },
+ "tenses-046": {
+  "en": "“It's the first time” is followed by the present perfect: “I have seen”.",
+  "flag": null
+ },
+ "tenses-047": {
+  "en": "“Since” with a situation lasting up to now needs the present perfect negative: “haven't seen”.",
+  "flag": null
+ },
+ "tenses-048": {
+  "en": "“While” introduces the ongoing background action in the past continuous: “was washing”.",
+  "flag": null
+ },
+ "tenses-049": {
+  "en": "The past perfect “had forgotten” shows the forgetting happened before she had to wait outside.",
+  "flag": "Past simple “forgot” is also fully correct: “She forgot her keys, so she had to wait outside.”"
+ },
+ "tenses-050": {
+  "en": "To say how long something will have lasted by a future point, use the future perfect: “will have lived”.",
+  "flag": null
+ },
+ "tenses-051": {
+  "en": "The past continuous “was trying” shows the attempt was in progress when the phone died.",
+  "flag": "Past simple “tried” is also fully correct and natural: “I tried to call you, but my phone died.”"
+ },
+ "tenses-052": {
+  "en": "“Today” is an unfinished time period, so use the present perfect: “has drunk”.",
+  "flag": null
+ },
+ "tenses-053": {
+  "en": "The concert started before we arrived, so use the past perfect: “had already started”.",
+  "flag": null
+ },
+ "tenses-054": {
+  "en": "An action that started in the past and is still continuing uses the present perfect continuous: “have been waiting”.",
+  "flag": null
+ },
+ "tenses-055": {
+  "en": "The past continuous “was waiting” describes an action in progress at a past moment.",
+  "flag": null
+ },
+ "tenses-056": {
+  "en": "When “Hardly” starts a sentence, the subject and auxiliary are inverted: “Hardly had I closed”.",
+  "flag": null
+ },
+ "tenses-057": {
+  "en": "Fronted “No sooner” triggers inversion with the past perfect: “No sooner had we left than…”.",
+  "flag": null
+ },
+ "tenses-058": {
+  "en": "“By” + a future time with a passive meaning needs the future perfect passive: “will have been completed”.",
+  "flag": null
+ },
+ "tenses-059": {
+  "en": "“It's high time” is followed by the past simple to mean something should already have happened: “took”.",
+  "flag": null
+ },
+ "tenses-060": {
+  "en": "“Would rather” + a different subject takes the past simple for a present or future wish: “I'd rather you came.”",
+  "flag": null
+ },
+ "tenses-061": {
+  "en": "This is the passive reporting structure (from “It is believed that he left…”): “He is believed to have left”.",
+  "flag": null
+ },
+ "tenses-062": {
+  "en": "“The moment” introduces a time clause; both actions are in the past, so use the past simple “entered”.",
+  "flag": null
+ },
+ "tenses-063": {
+  "en": "The past perfect continuous “had been planning” stresses an activity continuing before another past event (getting approval).",
+  "flag": "Past simple “planned” is also correct; “before” already makes the sequence clear."
+ },
+ "tenses-064": {
+  "en": "Completion before a future point uses the future perfect: “will have finished”.",
+  "flag": null
+ },
+ "tenses-065": {
+  "en": "The past continuous “was pretending” shows she was already pretending when the manager came in.",
+  "flag": "Past simple “pretended” is also fully correct (she started pretending when he came in)."
+ },
+ "tenses-066": {
+  "en": "Seeing the film happened before the past state “knew”, so use the past perfect “had seen”.",
+  "flag": null
+ },
+ "tenses-067": {
+  "en": "“Since” + a past point with ongoing growth uses the present perfect continuous: “has been growing”.",
+  "flag": null
+ },
+ "tenses-068": {
+  "en": "Fronted “Never” triggers inversion; with life experience up to now use the present perfect: “have I seen”.",
+  "flag": null
+ },
+ "tenses-069": {
+  "en": "In reported speech, an action earlier than the reporting verb shifts back to the past perfect: “had posted”.",
+  "flag": null
+ },
+ "tenses-070": {
+  "en": "“By the time you read this” refers to the future, so the main clause uses the future perfect: “will have left”.",
+  "flag": null
+ },
+ "tenses-071": {
+  "en": "The past perfect “hadn't brought” shows the omission happened before getting soaked.",
+  "flag": "Past simple “didn't bring” is also fully correct and more natural here."
+ },
+ "tenses-072": {
+  "en": "The present perfect continuous “has been working” describes an activity lasting all morning with present relevance.",
+  "flag": "Without context, past simple “worked” (morning finished) is equally correct."
+ },
+ "tenses-073": {
+  "en": "Fronted “Scarcely” triggers inversion with the past perfect: “Scarcely had he sat down when…”.",
+  "flag": null
+ },
+ "tenses-074": {
+  "en": "An action being done to the house at a past moment needs the past continuous passive: “was being painted”.",
+  "flag": null
+ },
+ "tenses-075": {
+  "en": "After “wish”, regret about the past uses the past perfect: “I wish I hadn't spent”.",
+  "flag": null
+ },
+ "tenses-076": {
+  "en": "“Suppose” introducing an imaginary situation takes the subjunctive “were”, matching “would” in the main clause.",
+  "flag": null
+ },
+ "tenses-077": {
+  "en": "“By the time we reach” refers to the future, so the main clause uses the future perfect: “will have left”.",
+  "flag": null
+ },
+ "tenses-078": {
+  "en": "The past perfect “had known” shows a state that existed before another past action (reporting it).",
+  "flag": "Past simple “knew” is also fully correct; “before” already makes the sequence clear."
+ },
+ "tenses-079": {
+  "en": "An action continuing from eight o'clock until now uses the present perfect continuous: “have been waiting”.",
+  "flag": null
+ },
+ "tenses-080": {
+  "en": "“Were it not for” is an inverted unreal conditional; the key marks “would have missed”, though “were” normally pairs with “would miss”.",
+  "flag": "“Were it not for” refers to the present and normally pairs with “would miss”; the explanation contradicts itself about which form fits."
+ },
+ "tenses-081": {
+  "en": "“Had she listened” is the inverted third conditional, so the result clause uses “would not have made”.",
+  "flag": null
+ },
+ "tenses-082": {
+  "en": "The past perfect continuous “had been debating” shows an activity lasting up to a past moment (the vote).",
+  "flag": null
+ },
+ "tenses-083": {
+  "en": "Fronted “Not until…” causes inversion in the main clause: “did I realise”.",
+  "flag": null
+ },
+ "tenses-084": {
+  "en": "“Only after…” at the start triggers inversion in the main clause: “did we understand”.",
+  "flag": null
+ },
+ "tenses-085": {
+  "en": "The perfect infinitive “to have left” refers to an action earlier than the reporting verb “is reported”.",
+  "flag": null
+ },
+ "tenses-086": {
+  "en": "Fronted “Rarely” triggers inversion; with experience up to now use the present perfect: “have I heard”.",
+  "flag": null
+ },
+ "tenses-087": {
+  "en": "The records vanished before the auditors arrived, so use the past perfect: “had disappeared”.",
+  "flag": null
+ },
+ "tenses-088": {
+  "en": "“Would rather” is followed by the bare infinitive: “would rather refuse”, not “to refuse”.",
+  "flag": null
+ },
+ "tenses-089": {
+  "en": "“So far” means up to now, so use the present perfect: “has yielded”.",
+  "flag": null
+ },
+ "tenses-090": {
+  "en": "Fronted negative “Little” triggers inversion; for a past event use “did he know”.",
+  "flag": null
+ },
+ "tenses-091": {
+  "en": "This mixed conditional refers to an unreal past condition, so the if-clause uses the past perfect passive: “had been verified”.",
+  "flag": null
+ },
+ "tenses-092": {
+  "en": "The perfect infinitive “to have read” after “claim” shows the reading happened before the claim.",
+  "flag": null
+ },
+ "tenses-093": {
+  "en": "“Since 2015” with a situation continuing to now requires the present perfect: “has been”.",
+  "flag": null
+ },
+ "tenses-094": {
+  "en": "“Under no circumstances” is already negative, so it takes an affirmative auxiliary with inversion: “should the results be disclosed”.",
+  "flag": "“must” and “may” are also correct: “Under no circumstances must/may the results be disclosed.”"
+ },
+ "tenses-095": {
+  "en": "The past perfect “had applied” shows the applications came before the past success.",
+  "flag": "Past simple “applied” is also correct; “before” already makes the sequence clear."
+ },
+ "tenses-096": {
+  "en": "“It is essential that” takes the subjunctive (base form), so the passive is “be submitted”.",
+  "flag": null
+ },
+ "tenses-097": {
+  "en": "“For over a century” with a state continuing to now requires the present perfect: “has been missing”.",
+  "flag": null
+ },
+ "tenses-098": {
+  "en": "Fronted “Nowhere” triggers inversion; for a general future statement use “will you find”.",
+  "flag": null
+ },
+ "tenses-099": {
+  "en": "“Had I known” is the inverted form of “If I had known” in a third conditional.",
+  "flag": null
+ },
+ "tenses-100": {
+  "en": "“Since the 1990s” with a continuing state needs the present perfect: “has been accepted”.",
+  "flag": null
+ },
+ "tenses-101": {
+  "en": "A time clause after “only when” uses the present simple for the future; “data” is treated as plural here, so “are”.",
+  "flag": "“data” with singular “is” is also standard; both “is” and “are” are correct."
+ },
+ "tenses-102": {
+  "en": "“No sooner” is always paired with “than”: “had no sooner sat down than…”.",
+  "flag": null
+ },
+ "tenses-103": {
+  "en": "“Scarcely” is paired with “when”: “Scarcely had they left when…”; “than” goes with “no sooner”.",
+  "flag": null
+ },
+ "tenses-104": {
+  "en": "“The findings” is plural, so the present simple verb has no -s: “accord with”.",
+  "flag": null
+ },
+ "tenses-105": {
+  "en": "Formal letter phrases use the present simple: “I regret to inform you…”.",
+  "flag": null
+ },
+ "tenses-106": {
+  "en": "“By 2030” marks completion before a future point, so use the future perfect: “will have grown”.",
+  "flag": null
+ },
+ "tenses-107": {
+  "en": "In this inversion with fronted “Such”, the verb agrees with “the demand” (singular) and is past: “was”.",
+  "flag": null
+ },
+ "tenses-108": {
+  "en": "“Insist that” takes the subjunctive base form, so the passive is “be postponed”.",
+  "flag": null
+ },
+ "tenses-109": {
+  "en": "The present perfect “has proved” presents the result as established up to now.",
+  "flag": "Past simple “proved” is also fully correct; nothing in the sentence requires the present perfect."
+ },
+ "tenses-110": {
+  "en": "Fronted “At no point” triggers inversion; for a past event use “did”.",
+  "flag": null
+ },
+ "mixed-001": {
+  "en": "Use “What” to ask for a name: “What is your name?”",
+  "flag": null
+ },
+ "mixed-002": {
+  "en": "“Apple” begins with a vowel sound, so use “an”.",
+  "flag": null
+ },
+ "mixed-003": {
+  "en": "“Than” requires a comparative adjective: “taller”.",
+  "flag": null
+ },
+ "mixed-004": {
+  "en": "“Child” has an irregular plural: “children” (not “childs” or “childrens”).",
+  "flag": null
+ },
+ "mixed-005": {
+  "en": "“Milk” is an uncountable noun, so use “there is”.",
+  "flag": null
+ },
+ "mixed-006": {
+  "en": "“My father” is third person singular, so the verb “be” is “is”.",
+  "flag": null
+ },
+ "mixed-007": {
+  "en": "Modal verbs like “can” are followed directly by the bare infinitive, so no word is needed: “I can swim”.",
+  "flag": null
+ },
+ "mixed-008": {
+  "en": "“These” is plural, so use “are”.",
+  "flag": null
+ },
+ "mixed-009": {
+  "en": "After the auxiliary “doesn't”, use the base form “have”.",
+  "flag": null
+ },
+ "mixed-010": {
+  "en": "Ask about age with “How old”.",
+  "flag": null
+ },
+ "mixed-011": {
+  "en": "The fixed phrase is “be good at” (+ -ing) to mean skilled at something.",
+  "flag": null
+ },
+ "mixed-012": {
+  "en": "The fixed phrase is “be interested in” something.",
+  "flag": null
+ },
+ "mixed-013": {
+  "en": "“The” + superlative compares one person with the whole group: “the cleverest student in the class”.",
+  "flag": "“most clever” is also accepted; both “cleverest” and “most clever” are correct."
+ },
+ "mixed-014": {
+  "en": "In first conditional if-clauses, use the present simple for the future: “If it rains”, not “will rain”.",
+  "flag": null
+ },
+ "mixed-015": {
+  "en": "A reported yes/no question is introduced by “if” or “whether”.",
+  "flag": null
+ },
+ "mixed-016": {
+  "en": "The antecedent “the book” is a thing, so the relative pronoun is “which”.",
+  "flag": null
+ },
+ "mixed-017": {
+  "en": "“Since” goes with a point in time (2018); “for” goes with a period.",
+  "flag": null
+ },
+ "mixed-018": {
+  "en": "In offers and polite requests, questions use “some” rather than “any”.",
+  "flag": null
+ },
+ "mixed-019": {
+  "en": "“Worst” is the irregular superlative of “bad”, used with “the… I've ever seen”.",
+  "flag": null
+ },
+ "mixed-020": {
+  "en": "“Mustn't” expresses prohibition; “needn't” and “don't have to” mean something is not necessary.",
+  "flag": null
+ },
+ "mixed-021": {
+  "en": "“For” is used with a period of time such as “three days”; “since” needs a starting point.",
+  "flag": null
+ },
+ "mixed-022": {
+  "en": "“Would like” is followed by the to-infinitive: “to go”.",
+  "flag": null
+ },
+ "mixed-023": {
+  "en": "In “be used to”, “to” is a preposition, so it is followed by a gerund: “getting up”.",
+  "flag": null
+ },
+ "mixed-024": {
+  "en": "“Neither” pairs with “nor”: “Neither Tom nor his friends”.",
+  "flag": null
+ },
+ "mixed-025": {
+  "en": "The letter received the action in the past, so use the past simple passive: “was written”.",
+  "flag": null
+ },
+ "mixed-026": {
+  "en": "“It's no use” is followed by a gerund: “worrying”.",
+  "flag": null
+ },
+ "mixed-027": {
+  "en": "In “look forward to”, “to” is a preposition, so use the gerund “hearing”.",
+  "flag": null
+ },
+ "mixed-028": {
+  "en": "“Hardly” pairs with “when” to mean “as soon as”: “Hardly had I arrived when…”.",
+  "flag": null
+ },
+ "mixed-029": {
+  "en": "When “Not only” begins a sentence, the clause is inverted: “Not only was he late…”.",
+  "flag": null
+ },
+ "mixed-030": {
+  "en": "“Would rather” is followed by the bare infinitive: “stay”.",
+  "flag": null
+ },
+ "mixed-031": {
+  "en": "“Suggest” is followed by a gerund, not a to-infinitive: “suggested postponing”.",
+  "flag": null
+ },
+ "mixed-032": {
+  "en": "The structure “the + comparative…, the + comparative” shows two things changing together: “the better”.",
+  "flag": null
+ },
+ "mixed-033": {
+  "en": "“Deny” is followed by a gerund: “denied taking”.",
+  "flag": null
+ },
+ "mixed-034": {
+  "en": "“It was the first time” is followed by the past perfect: “had travelled”.",
+  "flag": null
+ },
+ "mixed-035": {
+  "en": "After “wish”, an unreal present situation uses the past simple: “knew”.",
+  "flag": null
+ },
+ "mixed-036": {
+  "en": "“There's no point (in)” is followed by a gerund: “arguing”.",
+  "flag": null
+ },
+ "mixed-037": {
+  "en": "In “look forward to”, “to” is a preposition, so it takes the gerund “seeing”.",
+  "flag": null
+ },
+ "mixed-038": {
+  "en": "“Neither of” + plural noun normally takes a singular verb: “is”.",
+  "flag": null
+ },
+ "mixed-039": {
+  "en": "“Despite” is a preposition followed by a noun phrase; “Although” needs a full clause.",
+  "flag": null
+ },
+ "mixed-040": {
+  "en": "Passive reporting structure (from “It is believed that he stole…”): “He is believed to have stolen”.",
+  "flag": null
+ },
+ "mixed-041": {
+  "en": "“Can't help” (cannot stop oneself) is followed by a gerund: “crying”.",
+  "flag": null
+ },
+ "mixed-042": {
+  "en": "The past perfect continuous “had been waiting” shows waiting continued up to a past moment.",
+  "flag": null
+ },
+ "mixed-043": {
+  "en": "After “It's important”, the to-infinitive is the real subject: “to read”.",
+  "flag": null
+ },
+ "mixed-044": {
+  "en": "“Fall asleep” means to start sleeping; the past simple is “fell” (“felt” is from “feel”).",
+  "flag": null
+ },
+ "mixed-045": {
+  "en": "Causative “make” takes an object + bare infinitive: “made me tell”.",
+  "flag": null
+ },
+ "mixed-046": {
+  "en": "“No sooner” is always followed by “than”.",
+  "flag": null
+ },
+ "mixed-047": {
+  "en": "“Had better” is followed by the bare infinitive: “see”.",
+  "flag": null
+ },
+ "mixed-048": {
+  "en": "“Whose” shows possession: the man's car was stolen.",
+  "flag": null
+ },
+ "mixed-049": {
+  "en": "In “be used to”, “to” is a preposition, so it takes the gerund “waking”.",
+  "flag": null
+ },
+ "mixed-050": {
+  "en": "The fixed collocation is “apologise for” something.",
+  "flag": null
+ },
+ "mixed-051": {
+  "en": "“Hardly” pairs with “when”; “No sooner” would need “than”, and “Rarely”/“Seldom” don't fit this structure.",
+  "flag": null
+ },
+ "mixed-052": {
+  "en": "In this inversion with fronted “Such”, the verb agrees with singular “his anger” and is past: “was”.",
+  "flag": null
+ },
+ "mixed-053": {
+  "en": "Non-defining relative clauses (between commas) cannot use “that”; for things use “which”.",
+  "flag": null
+ },
+ "mixed-054": {
+  "en": "“It is essential that” takes the subjunctive base form: “he be present”.",
+  "flag": null
+ },
+ "mixed-055": {
+  "en": "Fronted “Not until…” causes inversion in the main clause: “did I realise”.",
+  "flag": null
+ },
+ "mixed-056": {
+  "en": "“Would rather do A than do B” uses the bare infinitive on both sides: “resign”.",
+  "flag": null
+ },
+ "mixed-057": {
+  "en": "“Data” is treated as a plural noun here, so the verb has no -s: “suggest”.",
+  "flag": "Singular “suggests” is also correct with “data”, as the explanation itself admits."
+ },
+ "mixed-058": {
+  "en": "“Despite” is a preposition followed by a noun phrase, expressing contrast.",
+  "flag": "Sentence is ungrammatical with the answer: “Despite for the delay” (should be “Despite the delay”)."
+ },
+ "mixed-059": {
+  "en": "The continuous infinitive “to be living” describes a current, ongoing situation after “is said”.",
+  "flag": "“to live” is also fully correct: “He is said to live in Canada.”"
+ },
+ "mixed-060": {
+  "en": "Fronted “Only by…” triggers inversion in the main clause: “can we solve”.",
+  "flag": null
+ },
+ "mixed-061": {
+  "en": "“Would sooner” + a different subject takes the past simple to express a wish: “didn't say”.",
+  "flag": null
+ },
+ "mixed-062": {
+  "en": "In “insist on”, “on” is a preposition, so use the gerund “paying”.",
+  "flag": null
+ },
+ "mixed-063": {
+  "en": "“Were I you” is the inverted form of “If I were you”.",
+  "flag": "Gap duplicates the verb: the answer produces “Were I were you”."
+ },
+ "mixed-064": {
+  "en": "“Far from” + adjective means “not at all”: “far from complete”.",
+  "flag": null
+ },
+ "mixed-065": {
+  "en": "“Tend” is followed by the to-infinitive: “tends to be”.",
+  "flag": null
+ },
+ "mixed-066": {
+  "en": "“Owing to” is a compound preposition meaning “because of”, followed by a noun: “owing to the rain”.",
+  "flag": null
+ },
+ "mixed-067": {
+  "en": "“Intention of” is followed by a gerund, since “of” is a preposition: “resigning”.",
+  "flag": null
+ },
+ "mixed-068": {
+  "en": "Active “make someone do” uses a bare infinitive, but in the passive the “to” returns: “was made to tell”.",
+  "flag": null
+ },
+ "mixed-069": {
+  "en": "Fronted “Rarely” triggers inversion; with experience up to now use the present perfect: “have I heard”.",
+  "flag": null
+ },
+ "mixed-070": {
+  "en": "The fixed structure is “the sooner…, the better”.",
+  "flag": null
+ },
+ "mixed-071": {
+  "en": "“Notwithstanding” is a formal preposition meaning “despite”, followed by a noun phrase; “Although” needs a clause.",
+  "flag": null
+ },
+ "mixed-072": {
+  "en": "Fronted negative “Little” triggers inversion; for the past use “did he anticipate”.",
+  "flag": null
+ },
+ "mixed-073": {
+  "en": "“Should you require…” is an inverted conditional; the main clause is a formal imperative: “do not hesitate”.",
+  "flag": "“don't” is equally correct: “don't hesitate to ask”."
+ },
+ "mixed-074": {
+  "en": "Non-defining relative clauses (between commas) use “which”, not “that”, for things.",
+  "flag": null
+ },
+ "mixed-075": {
+  "en": "“It is imperative that” takes the subjunctive base form: “be accounted for”.",
+  "flag": null
+ },
+ "mixed-076": {
+  "en": "“Be credited with” + gerund means people say someone did something: “credited with inventing”.",
+  "flag": null
+ },
+ "mixed-077": {
+  "en": "“On no account” is a fixed phrase meaning “never”; when fronted it triggers inversion.",
+  "flag": null
+ },
+ "mixed-078": {
+  "en": "The fixed phrase is “the extent to which”.",
+  "flag": null
+ },
+ "mixed-079": {
+  "en": "The perfect infinitive “to have made” refers to an action earlier than “is reputed”.",
+  "flag": null
+ },
+ "mixed-080": {
+  "en": "“Despite” can be followed by a gerund to show contrast: “Despite being overpriced”.",
+  "flag": null
+ },
+ "mixed-081": {
+  "en": "“Under no circumstances” is already negative, so it takes an affirmative auxiliary with inversion: “should the media be granted”.",
+  "flag": "“must” is also correct: “Under no circumstances must the media be granted access.”"
+ },
+ "mixed-082": {
+  "en": "“Worthy of” is followed by a noun or gerund because “of” is a preposition.",
+  "flag": "Marked answer gives “worthy of giving serious consideration”, which is wrong; the passive meaning needs “being given”."
+ },
+ "mixed-083": {
+  "en": "The structure is “make an attempt to do”: “no attempt to correct”.",
+  "flag": null
+ },
+ "mixed-084": {
+  "en": "The present participle “Suspecting” forms an adverbial clause; its subject “he” does the suspecting (active meaning).",
+  "flag": null
+ },
+ "mixed-085": {
+  "en": "“Whose” shows possession: the committee's members disagreed.",
+  "flag": null
+ },
+ "mixed-086": {
+  "en": "“But for” means “if it had not been for” and introduces an unreal condition.",
+  "flag": null
+ },
+ "mixed-087": {
+  "en": "Fronted “Seldom” triggers inversion; with experience up to now use the present perfect: “have I read”.",
+  "flag": null
+ },
+ "mixed-088": {
+  "en": "“Prospect of” is followed by a gerund, because “of” is a preposition: “the dispute resolving”.",
+  "flag": null
+ },
+ "mixed-089": {
+  "en": "In the concessive “adjective + as + clause” structure, the bare adjective comes first: “Strange as it may seem”.",
+  "flag": null
+ },
+ "mixed-090": {
+  "en": "“Deny” takes a gerund; the perfect passive gerund “having been informed” marks an earlier, passive action.",
+  "flag": "“being informed” is also correct after “deny” for a past action (cf. “denied taking”)."
+ },
+ "sentence-001": {
+  "en": "“Yesterday” signals the past, so use the past simple: “went”.",
+  "flag": null
+ },
+ "sentence-002": {
+  "en": "Present simple with singular “the cat” adds -s: “sleeps”.",
+  "flag": null
+ },
+ "sentence-003": {
+  "en": "“Would you like…?” is the fixed polite form for offers.",
+  "flag": null
+ },
+ "sentence-004": {
+  "en": "“Orange” begins with a vowel sound, so use “an”.",
+  "flag": null
+ },
+ "sentence-005": {
+  "en": "“Are” + -ing forms the present continuous: “are studying”.",
+  "flag": null
+ },
+ "sentence-006": {
+  "en": "“Every evening” shows a routine; singular “my mother” takes “cooks”.",
+  "flag": null
+ },
+ "sentence-007": {
+  "en": "“Two apples” is plural, so use “there are”.",
+  "flag": null
+ },
+ "sentence-008": {
+  "en": "The modal “can” is followed by the bare infinitive: “play”.",
+  "flag": null
+ },
+ "sentence-009": {
+  "en": "The subject position needs the subject pronoun “He”, not “His” or “Him”.",
+  "flag": null
+ },
+ "sentence-010": {
+  "en": "With “we”, the present simple negative is “do not”.",
+  "flag": null
+ },
+ "sentence-011": {
+  "en": "The antecedent “the boy” is a person, and the pronoun is the subject of “won”, so use “who”.",
+  "flag": null
+ },
+ "sentence-012": {
+  "en": "To mean “whether”, an indirect question is introduced by “if”: “I don't know if he will come.”",
+  "flag": null
+ },
+ "sentence-013": {
+  "en": "In reported speech after a past reporting verb (“asked”), the tense shifts back: “where I lived”.",
+  "flag": null
+ },
+ "sentence-014": {
+  "en": "“It is important that…” uses “that” to introduce the real subject clause.",
+  "flag": null
+ },
+ "sentence-015": {
+  "en": "After “the reason”, use the relative adverb “why”.",
+  "flag": null
+ },
+ "sentence-016": {
+  "en": "“Although” introduces a concessive clause: he kept working in spite of being tired.",
+  "flag": null
+ },
+ "sentence-017": {
+  "en": "The antecedent is a place and the clause needs an adverbial (“I was born in it”), so use “where”.",
+  "flag": null
+ },
+ "sentence-018": {
+  "en": "“When” introduces a time clause meaning “at the time that”: “I'll call you when I arrive.”",
+  "flag": null
+ },
+ "sentence-019": {
+  "en": "Comparatives are followed by “than” (not “then”).",
+  "flag": null
+ },
+ "sentence-020": {
+  "en": "“So + adjective + that” introduces a result clause.",
+  "flag": null
+ },
+ "sentence-021": {
+  "en": "After “the way”, the relative clause can use “that” or no relative word; “which” and “what” are wrong here.",
+  "flag": null
+ },
+ "sentence-022": {
+  "en": "“As soon as” means “immediately when”: we'll go out the moment the rain stops.",
+  "flag": "“As long as” (provided that) also fits grammatically and logically."
+ },
+ "sentence-023": {
+  "en": "This is a cleft sentence, “It was… that…”, emphasising the time “in 2010”.",
+  "flag": null
+ },
+ "sentence-024": {
+  "en": "“What” introduces a noun clause acting as the subject and is also the object of “said”.",
+  "flag": null
+ },
+ "sentence-025": {
+  "en": "“That” introduces an appositive clause explaining the content of “the fact”.",
+  "flag": null
+ },
+ "sentence-026": {
+  "en": "“No matter how” + adjective/adverb means “however”: “No matter how hard he tried”.",
+  "flag": null
+ },
+ "sentence-027": {
+  "en": "“So that” introduces a purpose clause.",
+  "flag": null
+ },
+ "sentence-028": {
+  "en": "“When” introduces a time clause referring to a future moment; the present simple is used in it.",
+  "flag": null
+ },
+ "sentence-029": {
+  "en": "After “the reason”, use the relative adverb “why”.",
+  "flag": null
+ },
+ "sentence-030": {
+  "en": "“Would rather” + a different subject takes the past simple: “I'd rather you told me”.",
+  "flag": null
+ },
+ "sentence-031": {
+  "en": "“The moment” can act as a conjunction meaning “as soon as”.",
+  "flag": null
+ },
+ "sentence-032": {
+  "en": "“Whether… or not” is the fixed structure meaning it makes no difference which.",
+  "flag": "“if” is also fully acceptable: “It doesn't matter if you come or not.”"
+ },
+ "sentence-033": {
+  "en": "In “the + comparative…, the + comparative”, both parts take “the”: “the more confident”.",
+  "flag": null
+ },
+ "sentence-034": {
+  "en": "After “as if”, an unreal situation takes the past simple: “as if he owned the place”.",
+  "flag": null
+ },
+ "sentence-035": {
+  "en": "“In case” is followed by a clause; “in case of” is followed by a noun.",
+  "flag": null
+ },
+ "sentence-036": {
+  "en": "Fronted “Not until…” causes inversion in the main clause: “did I realise”.",
+  "flag": null
+ },
+ "sentence-037": {
+  "en": "The relative pronoun is the object of “to” and refers to a person, so the formal form is “whom”.",
+  "flag": "“who” is also correct as an object pronoun in standard modern English."
+ },
+ "sentence-038": {
+  "en": "“However” + adjective/adverb means “no matter how”: “However hard he tried”.",
+  "flag": null
+ },
+ "sentence-039": {
+  "en": "Fronted “Only when…” triggers inversion in the main clause: “did we see”.",
+  "flag": null
+ },
+ "sentence-040": {
+  "en": "“That” introduces an appositive clause explaining the content of “the assumption”.",
+  "flag": null
+ },
+ "sentence-041": {
+  "en": "The cleft structure with “not until” is “It was not until… that…”.",
+  "flag": null
+ },
+ "sentence-042": {
+  "en": "“As” introduces a clause referring to the whole main clause: “As the evidence suggests, …”.",
+  "flag": null
+ },
+ "sentence-043": {
+  "en": "After “as though”, an unreal situation uses the subjunctive “were”.",
+  "flag": "Natural form would be “had been there himself”; “were there” is questionable and the intended meaning is unclear."
+ },
+ "sentence-044": {
+  "en": "The present participle “Knowing” forms an adverbial clause; “he” does the knowing (active meaning).",
+  "flag": null
+ },
+ "sentence-045": {
+  "en": "A complement clause meaning “if or not” uses “whether”: “The question is whether…”.",
+  "flag": null
+ },
+ "sentence-046": {
+  "en": "“Despite” is a preposition, so it is followed by a gerund (“having”); “Although” needs a clause.",
+  "flag": null
+ },
+ "sentence-047": {
+  "en": "“Such… that” introduces a result clause; here “such” is fronted with inversion.",
+  "flag": null
+ },
+ "sentence-048": {
+  "en": "In a “whatever” clause about the future, use the present simple: “Whatever happens”.",
+  "flag": null
+ },
+ "sentence-049": {
+  "en": "Non-defining relative clauses (between commas) cannot use “that”; use “which”.",
+  "flag": null
+ },
+ "sentence-050": {
+  "en": "“If” introduces a condition: if he had any idea, he kept it to himself.",
+  "flag": null
+ },
+ "sentence-051": {
+  "en": "“As is often the case” is a fixed phrase in which “as” refers to the whole main clause.",
+  "flag": null
+ },
+ "sentence-052": {
+  "en": "The fixed structure “not so much A as B” means “less A than B”.",
+  "flag": null
+ },
+ "sentence-053": {
+  "en": "The fixed phrase is “the degree to which”.",
+  "flag": null
+ },
+ "sentence-054": {
+  "en": "“Whatever” + noun means “no matter what the… is”: “Whatever the outcome”.",
+  "flag": null
+ },
+ "sentence-055": {
+  "en": "“Which” introduces a non-defining relative clause that refers back to the whole previous clause (his resigning). “That” cannot follow a comma in a non-defining clause, and “what” is not a relative pronoun here.",
+  "flag": null
+ },
+ "sentence-056": {
+  "en": "“Not only … but (also) …” is a fixed correlative pair; after “Not only” at the start, the second part is introduced by “but”.",
+  "flag": null
+ },
+ "sentence-057": {
+  "en": "“Whatever” introduces a concessive clause meaning “no matter what”, and it acts as the object of “say”. “However” would need an adjective or adverb after it.",
+  "flag": null
+ },
+ "sentence-058": {
+  "en": "“Not A but B” means “not A; instead, B”: the money did not matter, the principle did.",
+  "flag": null
+ },
+ "sentence-059": {
+  "en": "The double comparative “the + comparative …, the + comparative …” needs “the” in both halves: “The more carefully …, the more …”.",
+  "flag": null
+ },
+ "sentence-060": {
+  "en": "“Should that be the case” is an inverted conditional meaning “If that should be the case”; the auxiliary “should” moves before the subject “that”.",
+  "flag": null
+ },
+ "vocabulary-001": {
+  "en": "The fixed collocation is “make a decision”; we do not say “do a decision”.",
+  "flag": null
+ },
+ "vocabulary-002": {
+  "en": "The fixed expression is “do someone a favour”.",
+  "flag": null
+ },
+ "vocabulary-003": {
+  "en": "We “take a photo”; “make a photo” is not standard English.",
+  "flag": null
+ },
+ "vocabulary-004": {
+  "en": "The collocation is “take a break”, meaning have a short rest.",
+  "flag": null
+ },
+ "vocabulary-005": {
+  "en": "The fixed collocation is “make a mistake”, not “do a mistake”.",
+  "flag": null
+ },
+ "vocabulary-006": {
+  "en": "We “do homework”; “make homework” is a common learner error.",
+  "flag": null
+ },
+ "vocabulary-007": {
+  "en": "The fixed expression is “pay attention to”.",
+  "flag": null
+ },
+ "vocabulary-008": {
+  "en": "“Take care of” means look after or protect; it is a fixed phrasal expression.",
+  "flag": null
+ },
+ "vocabulary-009": {
+  "en": "“Funny” means making you laugh, which matches “I laughed a lot”. “Fun” means enjoyable, not necessarily humorous.",
+  "flag": null
+ },
+ "vocabulary-010": {
+  "en": "Use the -ed adjective “interested” to describe how a person feels; the -ing form “interesting” describes the thing that causes the feeling.",
+  "flag": null
+ },
+ "vocabulary-011": {
+  "en": "“Advice” is an uncountable noun, so it has no plural “advices”; “advise” is the verb.",
+  "flag": null
+ },
+ "vocabulary-012": {
+  "en": "“Furniture” is an uncountable noun: no plural -s and no “a”.",
+  "flag": null
+ },
+ "vocabulary-013": {
+  "en": "“Information” is an uncountable noun, so it cannot take -s or “an”.",
+  "flag": null
+ },
+ "vocabulary-014": {
+  "en": "“Progress” is uncountable, and the collocation is “make progress”, so no plural or article.",
+  "flag": null
+ },
+ "vocabulary-015": {
+  "en": "After the linking verb “is”, we need an adjective: “good”. “Well” as an adjective usually refers to health, and “nicely” is an adverb.",
+  "flag": "“better” is also fully correct (“The weather is better today”)."
+ },
+ "vocabulary-016": {
+  "en": "An adverb modifies the verb “speaks”, so we use “well”; “good” is an adjective.",
+  "flag": null
+ },
+ "vocabulary-017": {
+  "en": "“Leave something somewhere” means put it there and forget to take it. “Forget” is not normally used with a place.",
+  "flag": null
+ },
+ "vocabulary-018": {
+  "en": "“Miss the train” means fail to catch it; “lose” is used for objects you can no longer find.",
+  "flag": null
+ },
+ "vocabulary-019": {
+  "en": "“Tell” takes a person as its object: “tell me the way”. “Say” does not take a person object directly.",
+  "flag": null
+ },
+ "vocabulary-020": {
+  "en": "We use “speak” for languages: “speak three languages”.",
+  "flag": null
+ },
+ "vocabulary-021": {
+  "en": "“Talk about something” means discuss it; “said” and “told” do not fit this pattern.",
+  "flag": "“spoke” is also fully correct (“We spoke about the plan for hours”)."
+ },
+ "vocabulary-022": {
+  "en": "The fixed collocation is “make a complaint”.",
+  "flag": null
+ },
+ "vocabulary-023": {
+  "en": "“Take your time” is a fixed expression meaning “don’t hurry”.",
+  "flag": null
+ },
+ "vocabulary-024": {
+  "en": "“Lose weight” uses the verb “lose”; “loose” is an adjective meaning not tight.",
+  "flag": null
+ },
+ "vocabulary-025": {
+  "en": "The standard collocation is “make an appointment”.",
+  "flag": "“set up” is also correct (“set up an appointment”)."
+ },
+ "vocabulary-026": {
+  "en": "An adverb, “completely”, is needed to modify the adjective “different”.",
+  "flag": null
+ },
+ "vocabulary-027": {
+  "en": "An adverb, “wrongly”, modifies the past participle “accused”; “wrong” and “wrongful” are adjectives here.",
+  "flag": null
+ },
+ "vocabulary-028": {
+  "en": "The fixed collocation is “a sense of humour”.",
+  "flag": null
+ },
+ "vocabulary-029": {
+  "en": "“Side effects” uses the noun “effect” in the plural; “affect” is normally a verb.",
+  "flag": null
+ },
+ "vocabulary-030": {
+  "en": "After “will” we need a verb: “affect” means influence. “Effect” is usually a noun.",
+  "flag": null
+ },
+ "vocabulary-031": {
+  "en": "“I’m afraid” signals polite disagreement, so “disagree with you” fits; “am disagree” is ungrammatical because “disagree” is a verb.",
+  "flag": null
+ },
+ "vocabulary-032": {
+  "en": "The sentence already contains “to”, so only “agreed” works: “agree to a plan” means accept it. The other options would double the preposition.",
+  "flag": null
+ },
+ "vocabulary-033": {
+  "en": "“Reduce its workforce” means cut the number of staff; “refuse”, “reject” and “decline” mean say no.",
+  "flag": null
+ },
+ "vocabulary-034": {
+  "en": "“Remind someone of something” means make them remember it; “remember” does not take this pattern.",
+  "flag": null
+ },
+ "vocabulary-035": {
+  "en": "“Can’t afford to do something” means not have enough money for it; “effort” is a noun.",
+  "flag": null
+ },
+ "vocabulary-036": {
+  "en": "The collocation is “put effort into something”.",
+  "flag": null
+ },
+ "vocabulary-037": {
+  "en": "“Take something seriously” means treat it as important.",
+  "flag": null
+ },
+ "vocabulary-038": {
+  "en": "“Fall through” is a phrasal verb meaning fail to happen, used for plans and deals.",
+  "flag": null
+ },
+ "vocabulary-039": {
+  "en": "“Make up your mind” is a fixed expression meaning decide.",
+  "flag": null
+ },
+ "vocabulary-040": {
+  "en": "“Come up with” is a phrasal verb meaning think of an idea or plan.",
+  "flag": null
+ },
+ "vocabulary-041": {
+  "en": "“Give up” is a phrasal verb meaning stop trying.",
+  "flag": null
+ },
+ "vocabulary-042": {
+  "en": "“Put off” means postpone; here it is passive: “was put off”.",
+  "flag": null
+ },
+ "vocabulary-043": {
+  "en": "“Take after” means resemble an older family member; “look after” means take care of.",
+  "flag": null
+ },
+ "vocabulary-044": {
+  "en": "“Look into” is a phrasal verb meaning investigate.",
+  "flag": null
+ },
+ "vocabulary-045": {
+  "en": "“Run out of” means use all of something so none is left.",
+  "flag": null
+ },
+ "vocabulary-046": {
+  "en": "After “is” we need an adjective: “be crucial to” means be extremely important to.",
+  "flag": null
+ },
+ "vocabulary-047": {
+  "en": "The collocation is “take responsibility”.",
+  "flag": null
+ },
+ "vocabulary-048": {
+  "en": "“Shed light on” is an idiom meaning help to explain or clarify.",
+  "flag": null
+ },
+ "vocabulary-049": {
+  "en": "“Take account of” means consider something when deciding.",
+  "flag": null
+ },
+ "vocabulary-050": {
+  "en": "“Hold up” here means remain convincing when examined closely.",
+  "flag": "“stand” is also correct; “stand up to scrutiny” is the more standard idiom."
+ },
+ "vocabulary-051": {
+  "en": "The past participle “related” works as an adjective after “are”: “closely related” means strongly connected.",
+  "flag": null
+ },
+ "vocabulary-052": {
+  "en": "“Be aware of” means know about or realise; “awake” means not asleep.",
+  "flag": null
+ },
+ "vocabulary-053": {
+  "en": "“Be bound to do something” means be certain to happen.",
+  "flag": null
+ },
+ "vocabulary-054": {
+  "en": "After “is” we need the adjective “relevant”; “be relevant to” means connected with.",
+  "flag": null
+ },
+ "vocabulary-055": {
+  "en": "“Miss the point” means fail to understand the main idea.",
+  "flag": null
+ },
+ "vocabulary-056": {
+  "en": "The collocation is “make a loss”, the opposite of “make a profit”.",
+  "flag": null
+ },
+ "vocabulary-057": {
+  "en": "“Tackle an issue” means deal with it directly and firmly; “deal” would need “with”.",
+  "flag": null
+ },
+ "vocabulary-058": {
+  "en": "“Cast doubt on” means make something seem less certain or true.",
+  "flag": "“throw” is also a recognised collocation (“throw doubt on”)."
+ },
+ "vocabulary-059": {
+  "en": "“Have an eye for (detail)” means be good at noticing it.",
+  "flag": null
+ },
+ "vocabulary-060": {
+  "en": "“Hold water” is an idiom meaning an argument is logical and convincing.",
+  "flag": null
+ },
+ "vocabulary-061": {
+  "en": "After “was” we need an adjective: “unequivocal” means completely clear, with no doubt.",
+  "flag": null
+ },
+ "vocabulary-062": {
+  "en": "An adjective is needed before the noun “resistance”; “stout resistance” means strong, determined opposition.",
+  "flag": null
+ },
+ "vocabulary-063": {
+  "en": "After “were” we need the adjective “blunt”, meaning very direct; “to the point of rudeness” shows how far it went.",
+  "flag": null
+ },
+ "vocabulary-064": {
+  "en": "The adverb “summarily” modifies “rejected” and means immediately, without discussion.",
+  "flag": null
+ },
+ "vocabulary-065": {
+  "en": "An adverb is needed to modify the adjective “irreconcilable”, so “mutually” is correct.",
+  "flag": null
+ },
+ "vocabulary-066": {
+  "en": "After “was” we need an adjective; “circumstantial” evidence suggests but does not directly prove something.",
+  "flag": null
+ },
+ "vocabulary-067": {
+  "en": "“Be loath to do something” (adjective) means be unwilling; “loathe” is a verb meaning hate.",
+  "flag": null
+ },
+ "vocabulary-068": {
+  "en": "An adjective modifies the noun “effects”; “deleterious” means harmful.",
+  "flag": null
+ },
+ "vocabulary-069": {
+  "en": "An adjective modifies “premise”; “spurious” means false or not genuinely valid.",
+  "flag": null
+ },
+ "vocabulary-070": {
+  "en": "“Be consistent with” means agree with or match; an adjective is needed after “was”.",
+  "flag": null
+ },
+ "pronouns-001": {
+  "en": "The possessive pronoun “mine” stands alone without a noun; “my” must be followed by a noun.",
+  "flag": null
+ },
+ "pronouns-002": {
+  "en": "After a preposition such as “to”, use the object pronoun “me”.",
+  "flag": null
+ },
+ "pronouns-003": {
+  "en": "The subject of the sentence needs the subject pronoun “They”.",
+  "flag": null
+ },
+ "pronouns-004": {
+  "en": "Before a noun we use the possessive determiner “his”: “his new bike”.",
+  "flag": null
+ },
+ "pronouns-005": {
+  "en": "When the subject and object are the same person, use a reflexive pronoun: “She hurt herself”.",
+  "flag": null
+ },
+ "pronouns-006": {
+  "en": "The possessive pronoun “hers” stands alone without a noun; “her” would need a noun after it.",
+  "flag": null
+ },
+ "pronouns-007": {
+  "en": "The reflexive pronoun “myself” at the end adds emphasis, meaning “without help”.",
+  "flag": null
+ },
+ "pronouns-008": {
+  "en": "“Enjoy oneself” is a fixed expression meaning have a good time: “We enjoyed ourselves”.",
+  "flag": null
+ },
+ "pronouns-009": {
+  "en": "“Help yourself to something” is a fixed expression meaning take what you want freely.",
+  "flag": null
+ },
+ "pronouns-010": {
+  "en": "“Neither of + plural noun” means not one of two and takes a singular verb: “Neither … is”.",
+  "flag": "“Either” also gives a correct sentence (“Either of the two answers is correct”)."
+ },
+ "pronouns-011": {
+  "en": "“Each of + plural noun” refers to every individual and takes a singular verb: “Each of them is”.",
+  "flag": "“Neither” is also fully correct (“Neither of them is a doctor”)."
+ },
+ "pronouns-012": {
+  "en": "“Milk” is uncountable, so use “a little”, meaning a small but sufficient amount; “a few” is for countable nouns.",
+  "flag": "“little” is also correct (“There is little milk left”); no context decides."
+ },
+ "pronouns-013": {
+  "en": "“Few” (without “a”) means hardly any, which matches “only three”; “a few” sounds more positive.",
+  "flag": null
+ },
+ "pronouns-014": {
+  "en": "In questions we normally use “anyone”: “Is there anyone here who …?”",
+  "flag": "“someone” is also natural in this question (“Is there someone here who speaks French?”)."
+ },
+ "pronouns-015": {
+  "en": "“Everyone” means all the people, so the whole class knew the answer; “anyone” is not used this way in positive statements.",
+  "flag": "“Someone” is also fully correct (“Someone in the class knew the answer”)."
+ },
+ "pronouns-016": {
+  "en": "In a positive request or offer, “someone else” means another person; “anyone else” is more typical in questions and negatives.",
+  "flag": null
+ },
+ "pronouns-017": {
+  "en": "For three or more, use “none” to mean not one; “neither” is only for two.",
+  "flag": null
+ },
+ "pronouns-018": {
+  "en": "The reflexive pronoun “itself” after a noun adds emphasis: “the problem itself” means the problem in its own right.",
+  "flag": null
+ },
+ "pronouns-019": {
+  "en": "The reflexive pronoun “themselves” emphasises that they did it without help.",
+  "flag": null
+ },
+ "pronouns-020": {
+  "en": "The possessive pronoun “mine” replaces “my umbrella” and acts as the subject.",
+  "flag": null
+ },
+ "pronouns-021": {
+  "en": "In formal grammar, “than” is followed by the subject form because the verb is understood: “taller than I (am)”. “Than me” is common in informal speech.",
+  "flag": null
+ },
+ "pronouns-022": {
+  "en": "After the preposition “between”, use object pronouns: “between you and me”.",
+  "flag": null
+ },
+ "pronouns-023": {
+  "en": "“Either … or …” means one of the two; the verb agrees with the nearer subject, “your brother”, so it is singular: “has”.",
+  "flag": null
+ },
+ "pronouns-024": {
+  "en": "“The team” is treated here as a single unit, so the reflexive pronoun is “itself”.",
+  "flag": null
+ },
+ "pronouns-025": {
+  "en": "“None of us” means not a single one of us; “no one” cannot be followed by “of”.",
+  "flag": "“Neither” is also correct if “us” is two people; nothing fixes the number."
+ },
+ "pronouns-026": {
+  "en": "When the subject and object are the same person, use a reflexive pronoun: “He blamed himself”.",
+  "flag": null
+ },
+ "pronouns-027": {
+  "en": "The reflexive pronoun that matches the generic subject “one” is “oneself”.",
+  "flag": null
+ },
+ "pronouns-028": {
+  "en": "After “is”, the possessive pronoun “mine” stands alone as the complement; “my” needs a noun.",
+  "flag": null
+ },
+ "pronouns-029": {
+  "en": "“Either of + plural noun” means one or the other of two and takes a singular verb: “leads”.",
+  "flag": "“Each” is also fully correct (“Each of the two roads leads to the village”)."
+ },
+ "pronouns-030": {
+  "en": "In a positive statement we use “something”; “anything” is typical in questions and negatives.",
+  "flag": "“nothing” is also fully correct (“I have nothing to tell you”)."
+ },
+ "pronouns-031": {
+  "en": "“Anyone who …” means any person at all who …, which fits a general open invitation.",
+  "flag": "“Everyone” is also fully correct (“Everyone who wants to come is welcome”)."
+ },
+ "pronouns-032": {
+  "en": "The reflexive “herself” is used for emphasis, but the natural word order is “She herself is not to blame”.",
+  "flag": "Sentence is unnatural (should be “She herself is not to blame”) and the explanation (“not oneself” = unwell) does not match."
+ },
+ "pronouns-033": {
+  "en": "“Whoever” is the subject of the verb “won” in the clause, so the subject form is needed, not “whomever”.",
+  "flag": null
+ },
+ "pronouns-034": {
+  "en": "“Whatever” introduces a noun clause that is the subject of the sentence, and it is also the object of “says”.",
+  "flag": null
+ },
+ "pronouns-035": {
+  "en": "After “is”, the possessive pronoun “yours” stands alone: “The decision is yours to make”.",
+  "flag": null
+ },
+ "pronouns-036": {
+  "en": "“Of its own making” uses the possessive determiner “its” before “own”; “it’s” means “it is”.",
+  "flag": null
+ },
+ "pronouns-037": {
+  "en": "“Neither of + plural noun” means not one of the two and takes a singular verb.",
+  "flag": "“Both”, “Each” and “All” also work; past-tense “impressed” shows no agreement."
+ },
+ "pronouns-038": {
+  "en": "The object refers to the same person as the subject, so the reflexive “himself” is needed.",
+  "flag": null
+ },
+ "pronouns-039": {
+  "en": "“Whatever + noun” means no matter what: “Whatever the outcome” = no matter what the outcome is.",
+  "flag": null
+ },
+ "pronouns-040": {
+  "en": "After “is”, the possessive pronoun “hers” stands alone, parallel to “mine”.",
+  "flag": null
+ },
+ "pronouns-041": {
+  "en": "“All that” introduces a relative clause; “all what” is a common error because “what” already means “the thing that”.",
+  "flag": null
+ },
+ "pronouns-042": {
+  "en": "“Pride oneself on” is a fixed expression meaning be proud of, so the reflexive “themselves” is needed.",
+  "flag": null
+ },
+ "pronouns-043": {
+  "en": "“As is known to all” is a fixed formal structure in which “as” refers to the whole main clause; “which” cannot begin a clause placed before the main clause.",
+  "flag": null
+ },
+ "pronouns-044": {
+  "en": "“Further” means additional or more (abstract); “farther” refers to physical distance.",
+  "flag": null
+ },
+ "pronouns-045": {
+  "en": "For two items, use “neither” (not one of the two); “none” is used for three or more.",
+  "flag": null
+ },
+ "pronouns-046": {
+  "en": "“Not be oneself” is an idiom meaning not behaving or feeling as usual.",
+  "flag": null
+ },
+ "pronouns-047": {
+  "en": "“Whatever be the reason” is a formal concessive structure meaning “whatever the reason may be”; “whatever” is the complement of “be”.",
+  "flag": null
+ },
+ "pronouns-048": {
+  "en": "“Whoever” is the subject of “is responsible” in the clause, so the subject form is needed after “with”.",
+  "flag": null
+ },
+ "pronouns-049": {
+  "en": "The reflexive “itself” is meant to emphasise the proposal, though “regarded the proposal itself as unworkable” would be the natural order.",
+  "flag": "“regarded the proposal as itself unworkable” is unnatural/ungrammatical."
+ },
+ "pronouns-050": {
+  "en": "“No one else” means not any other person, implying only he could have done it.",
+  "flag": "“Someone” and “Anyone” also give correct sentences (“Someone else could have done it”)."
+ },
+ "pronouns-051": {
+  "en": "“Speak for themselves” is an idiom meaning the results are clear without explanation.",
+  "flag": null
+ },
+ "pronouns-052": {
+  "en": "For three or more items, use “none” with a singular verb: “None of the arguments holds up”.",
+  "flag": "“Neither” is also correct; the sentence does not state there are three or more arguments."
+ },
+ "pronouns-053": {
+  "en": "The object of “admire” is a different person from the subject “one”, so the object pronoun “him” is used, not a reflexive.",
+  "flag": null
+ },
+ "pronouns-054": {
+  "en": "After the preposition “to”, use the object pronoun “them”; a reflexive is wrong because “them” does not refer to the subject.",
+  "flag": null
+ },
+ "pronouns-055": {
+  "en": "“Whatever + noun phrase” works as a concessive phrase meaning no matter what the consequences were.",
+  "flag": null
+ },
+ "conditionals-001": {
+  "en": "In a first conditional, the “if” clause uses the present simple for a future event: “If it rains tomorrow, we will …”. “Will” is not used in the “if” clause.",
+  "flag": null
+ },
+ "conditionals-002": {
+  "en": "A second conditional describes an unreal present situation: past simple in the “if” clause, “would” in the main clause.",
+  "flag": null
+ },
+ "conditionals-003": {
+  "en": "A zero conditional states a general fact or scientific law, so both clauses use the present simple: “If you heat ice, it melts”.",
+  "flag": "“will melt” is also correct (first conditional is acceptable for facts)."
+ },
+ "conditionals-004": {
+  "en": "In a first conditional, the “if” clause uses the present simple to refer to the future: “if I hear”.",
+  "flag": null
+ },
+ "conditionals-005": {
+  "en": "“Unless” means “if … not”; this is a first conditional, so the main clause uses “will”: “you will miss the bus”.",
+  "flag": null
+ },
+ "conditionals-006": {
+  "en": "A second conditional for an unreal present situation uses the past simple in the “if” clause: “If she studied …, she would …”.",
+  "flag": null
+ },
+ "conditionals-007": {
+  "en": "In the second conditional, “were” is used for all persons in formal English: “If I were you”.",
+  "flag": null
+ },
+ "conditionals-008": {
+  "en": "“Unless” means “if … not”: you will fail if you do not work harder.",
+  "flag": null
+ },
+ "conditionals-009": {
+  "en": "In a first conditional, the “if” clause uses the present simple for a future possibility: “If he is late again, he’ll …”.",
+  "flag": null
+ },
+ "conditionals-010": {
+  "en": "A zero conditional expresses a general truth, so both clauses use the present simple: “they die”.",
+  "flag": "“will die” is also fully correct."
+ },
+ "conditionals-011": {
+  "en": "A third conditional describes an unreal past: past perfect in the “if” clause (“had known”) and “would have + past participle” in the main clause.",
+  "flag": null
+ },
+ "conditionals-012": {
+  "en": "In a third conditional, the main clause uses “would have + past participle”: “would have passed”.",
+  "flag": null
+ },
+ "conditionals-013": {
+  "en": "The main clause of a third conditional uses “would have + past participle”: “I would have gone”.",
+  "flag": null
+ },
+ "conditionals-014": {
+  "en": "In a second conditional, the main clause uses “would + base verb”: “I would buy”.",
+  "flag": null
+ },
+ "conditionals-015": {
+  "en": "“Had I known” is an inverted third conditional meaning “If I had known”; “if” is dropped and “had” moves before the subject.",
+  "flag": null
+ },
+ "conditionals-016": {
+  "en": "“Should you need …” is an inverted conditional meaning “If you should need …”; “should” is followed by the base verb.",
+  "flag": null
+ },
+ "conditionals-017": {
+  "en": "This is a second conditional (past simple “had” in the “if” clause), so the main clause uses “would”.",
+  "flag": null
+ },
+ "conditionals-018": {
+  "en": "“As long as” means “only if” or “on condition that”, which fits giving permission with a condition.",
+  "flag": null
+ },
+ "conditionals-019": {
+  "en": "“In case” + clause means as a precaution against something happening; “in case of” must be followed by a noun.",
+  "flag": null
+ },
+ "conditionals-020": {
+  "en": "“Were it not for …” is an inverted form of “If it were not for …”, meaning without.",
+  "flag": null
+ },
+ "conditionals-021": {
+  "en": "“Could have helped” shows an unreal past, so the “if” clause needs the past perfect: “had told”.",
+  "flag": null
+ },
+ "conditionals-022": {
+  "en": "The main clause “would have arrived” refers to the past, so the “if” clause needs the past perfect: “If it hadn’t been for the rain”.",
+  "flag": null
+ },
+ "conditionals-023": {
+  "en": "“If” introduces a condition: I’ll help on the condition that you ask. “Although” and “despite” express contrast.",
+  "flag": null
+ },
+ "conditionals-024": {
+  "en": "This is a mixed conditional: the past perfect “had left” refers to the past, and “wouldn’t be late now” refers to the present result.",
+  "flag": null
+ },
+ "conditionals-025": {
+  "en": "“Should he come” is an inverted conditional meaning “If he should come”, suggesting it is possible but not certain.",
+  "flag": null
+ },
+ "conditionals-026": {
+  "en": "In the second conditional, formal English uses “were” for all persons: “If I were you”.",
+  "flag": null
+ },
+ "conditionals-027": {
+  "en": "The main clause uses “would”, so the hypothetical “supposing” clause needs the past simple: “refused”.",
+  "flag": null
+ },
+ "conditionals-028": {
+  "en": "“If only” + past simple expresses a wish about the present; formal English uses “were” for all persons.",
+  "flag": null
+ },
+ "conditionals-029": {
+  "en": "“Would rather” + a different subject is followed by the past simple to talk about the present or future: “I would rather you came”.",
+  "flag": null
+ },
+ "conditionals-030": {
+  "en": "“It’s time + subject + past simple” means something should already be happening: “It’s time we made a decision”.",
+  "flag": null
+ },
+ "conditionals-031": {
+  "en": "“But for” means “if it had not been for”, and is followed by a noun: “But for the delay, we would have …”.",
+  "flag": null
+ },
+ "conditionals-032": {
+  "en": "This is a mixed conditional: the past perfect “had accepted” is about the past, while “would be working now” is the present result.",
+  "flag": null
+ },
+ "conditionals-033": {
+  "en": "“Had it not been for” is an inverted third conditional, so the main clause needs “would have + past participle”: “would have failed”.",
+  "flag": null
+ },
+ "conditionals-034": {
+  "en": "“Should you change your mind” is an inverted conditional meaning “if you happen to change your mind”.",
+  "flag": null
+ },
+ "conditionals-035": {
+  "en": "“Wish” + past perfect expresses regret about the past; “then” shows the time is past: “I wish I had known”.",
+  "flag": null
+ },
+ "conditionals-036": {
+  "en": "“If only” + past perfect expresses regret about something in the past: “If only he had told me”.",
+  "flag": null
+ },
+ "conditionals-037": {
+  "en": "After “suppose”, the past simple can present a situation as imaginary or unlikely: “Suppose you won the lottery”.",
+  "flag": "“win” is also fully correct (“Suppose you win the lottery — what then?”)."
+ },
+ "conditionals-038": {
+  "en": "“Were + subject + to + base verb” is a formal inverted conditional for an unlikely future event: “Were she to refuse”.",
+  "flag": null
+ },
+ "conditionals-039": {
+  "en": "After “as if”, the past simple shows the situation is unreal: he behaves like someone who knows everything, but he does not.",
+  "flag": "“knows” is also standard after “as if” (“acts as if he knows everything”)."
+ },
+ "conditionals-040": {
+  "en": "“In case” means as a precaution: take a map because you might get lost. “If” would mean take it only after you get lost.",
+  "flag": null
+ },
+ "conditionals-041": {
+  "en": "The main clause “would have lost” refers to an unreal past, so the “if” clause needs the past perfect: “had failed”.",
+  "flag": null
+ },
+ "conditionals-042": {
+  "en": "“Were I to be offered …” is a formal inverted conditional meaning “If I were to be offered …”.",
+  "flag": null
+ },
+ "conditionals-043": {
+  "en": "In a first conditional, the “unless” clause uses the present simple for a future event: “comes through”.",
+  "flag": null
+ },
+ "conditionals-044": {
+  "en": "“Wouldn’t have said” refers to an unreal past, so the “if” clause needs the past perfect: “if I had been you”.",
+  "flag": null
+ },
+ "conditionals-045": {
+  "en": "“It would be better if” + past simple makes a polite hypothetical suggestion about the present or future: “if you told me”.",
+  "flag": null
+ },
+ "conditionals-046": {
+  "en": "The intended structure is an inverted conditional for an unlikely event, but with “to arise” the correct form is “Were the opportunity to arise”; “Should” takes a bare verb.",
+  "flag": "Marked answer is wrong: “Should the opportunity to arise” is ungrammatical; “Were” is correct with “to arise”."
+ },
+ "conditionals-047": {
+  "en": "“Had the warning been heeded” is an inverted third conditional, so the main clause uses the passive “would have been + past participle”.",
+  "flag": null
+ },
+ "conditionals-048": {
+  "en": "“Were it not for” refers to an unreal present situation, so the main clause uses “would + base verb”: “would be”.",
+  "flag": null
+ },
+ "conditionals-049": {
+  "en": "“But for her intervention” refers to an unreal past, so the main clause uses “would have + past participle”: “would have fallen through”.",
+  "flag": null
+ },
+ "conditionals-050": {
+  "en": "“Should such a situation arise” is an inverted conditional meaning “If such a situation should arise”, followed by the base verb.",
+  "flag": null
+ },
+ "conditionals-051": {
+  "en": "After “as though”, the past simple signals an unreal situation: he talks like someone who knows the whole story.",
+  "flag": "“knows” is also standard after “as though”."
+ },
+ "conditionals-052": {
+  "en": "“Would have been caught” refers to an unreal past, so the “if” clause needs the past perfect passive: “had been checked”.",
+  "flag": null
+ },
+ "conditionals-053": {
+  "en": "“Would rather” + a different subject takes the past simple to express a present or future preference: “I would rather he handled it”.",
+  "flag": null
+ },
+ "conditionals-054": {
+  "en": "“Were he to resign” is a formal inverted conditional meaning “If he were to resign”, for an unlikely future event.",
+  "flag": null
+ },
+ "conditionals-055": {
+  "en": "“Given more time” stands for an implied “if” clause; the answer treats it as an unreal past, so the main clause uses “would have + past participle”.",
+  "flag": "“would find” is also correct; nothing in the sentence forces a past reading."
+ },
+ "prepositions-001": {
+  "en": "Use “at” with clock times: “at seven o’clock”.",
+  "flag": null
+ },
+ "prepositions-002": {
+  "en": "Use “on” with days of the week and dates: “on Monday”.",
+  "flag": null
+ },
+ "prepositions-003": {
+  "en": "Use “in” with years, months and longer periods: “in 1998”.",
+  "flag": null
+ },
+ "prepositions-004": {
+  "en": "Use “on” for something resting on a surface: “on the table”.",
+  "flag": null
+ },
+ "prepositions-005": {
+  "en": "Use “in” with cities and countries: “in Beijing”.",
+  "flag": null
+ },
+ "prepositions-006": {
+  "en": "“Home” works as an adverb after verbs of movement, so no preposition is used: “go home”, not “go to home”.",
+  "flag": null
+ },
+ "prepositions-007": {
+  "en": "Use “in” for something inside a container: “in the box”.",
+  "flag": null
+ },
+ "prepositions-008": {
+  "en": "“By” + transport (with no article) describes how you travel: “by bus”, “by train”.",
+  "flag": null
+ },
+ "prepositions-009": {
+  "en": "The verb “wait” takes “for” before the person or thing expected: “wait for me”.",
+  "flag": "“with” also gives a correct, natural sentence (“Wait with me here”)."
+ },
+ "prepositions-010": {
+  "en": "“For” shows who receives or benefits from something: “This present is for you”.",
+  "flag": null
+ },
+ "prepositions-011": {
+  "en": "The fixed adjective + preposition pattern is “good at” a subject or skill.",
+  "flag": null
+ },
+ "prepositions-012": {
+  "en": "The fixed pattern is “afraid of” something.",
+  "flag": null
+ },
+ "prepositions-013": {
+  "en": "The fixed pattern is “interested in” something.",
+  "flag": null
+ },
+ "prepositions-014": {
+  "en": "Use “arrive at” for a specific place such as a building or airport; “arrive to” is incorrect.",
+  "flag": null
+ },
+ "prepositions-015": {
+  "en": "Use “arrive in” for cities and countries: “arrived in Japan”.",
+  "flag": null
+ },
+ "prepositions-016": {
+  "en": "The pattern is “thank someone for something”.",
+  "flag": null
+ },
+ "prepositions-017": {
+  "en": "The fixed pattern is “be married to someone”, not “married with”.",
+  "flag": null
+ },
+ "prepositions-018": {
+  "en": "In “look forward to”, “to” is a preposition, so it is followed by a gerund: “to seeing you”.",
+  "flag": null
+ },
+ "prepositions-019": {
+  "en": "The standard pattern is “different from”.",
+  "flag": "“to” is also correct in British English (“different to”)."
+ },
+ "prepositions-020": {
+  "en": "The pattern is “spend time on something”: “spent two hours on my homework”.",
+  "flag": null
+ },
+ "prepositions-021": {
+  "en": "The fixed pattern is “responsible for” something.",
+  "flag": null
+ },
+ "prepositions-022": {
+  "en": "“In time (for)” means early enough for something; “on time” means at the scheduled time.",
+  "flag": "“on” is also correct (“We arrived on time for the film”)."
+ },
+ "prepositions-023": {
+  "en": "“On time” means punctually, at the planned time.",
+  "flag": null
+ },
+ "prepositions-024": {
+  "en": "The fixed pattern is “proud of” someone or something.",
+  "flag": null
+ },
+ "prepositions-025": {
+  "en": "Use “agree with” a person or their opinion; “agree to” is for a plan or proposal.",
+  "flag": null
+ },
+ "prepositions-026": {
+  "en": "The verb “depend” is always followed by “on”.",
+  "flag": null
+ },
+ "prepositions-027": {
+  "en": "The pattern is “succeed in + -ing”: “succeeded in passing”.",
+  "flag": null
+ },
+ "prepositions-028": {
+  "en": "The pattern is “insist on + -ing”: “insisted on paying”.",
+  "flag": null
+ },
+ "prepositions-029": {
+  "en": "In “be accustomed to”, “to” is a preposition, so it is followed by a gerund: “getting up”.",
+  "flag": null
+ },
+ "prepositions-030": {
+  "en": "The pattern is “accuse someone of something”: “accused of stealing”.",
+  "flag": null
+ },
+ "prepositions-031": {
+  "en": "The fixed pattern is “based on”.",
+  "flag": null
+ },
+ "prepositions-032": {
+  "en": "The pattern is “capable of + -ing”; “capable to” is incorrect.",
+  "flag": null
+ },
+ "prepositions-033": {
+  "en": "The pattern is “congratulate someone on something”.",
+  "flag": null
+ },
+ "prepositions-034": {
+  "en": "The pattern is “suffer from” an illness or problem.",
+  "flag": null
+ },
+ "prepositions-035": {
+  "en": "In “object to”, “to” is a preposition, so it is followed by a gerund: “being treated”.",
+  "flag": null
+ },
+ "prepositions-036": {
+  "en": "“Result from” means be caused by (the success came from months of work); “result in” means cause.",
+  "flag": null
+ },
+ "prepositions-037": {
+  "en": "“Result in” means cause or lead to: the delay caused complaints.",
+  "flag": null
+ },
+ "prepositions-038": {
+  "en": "The fixed pattern is “keen on + noun/-ing”.",
+  "flag": null
+ },
+ "prepositions-039": {
+  "en": "The fixed pattern is “aware of” something.",
+  "flag": null
+ },
+ "prepositions-040": {
+  "en": "“Comply with” means obey a rule or regulation.",
+  "flag": null
+ },
+ "prepositions-041": {
+  "en": "“In line with” means consistent with or similar to.",
+  "flag": null
+ },
+ "prepositions-042": {
+  "en": "“On the whole” is a fixed phrase meaning generally or overall.",
+  "flag": null
+ },
+ "prepositions-043": {
+  "en": "“On purpose” is a fixed phrase meaning deliberately.",
+  "flag": null
+ },
+ "prepositions-044": {
+  "en": "“Under discussion” means currently being discussed.",
+  "flag": null
+ },
+ "prepositions-045": {
+  "en": "“By all accounts” is a fixed phrase meaning according to what everyone says.",
+  "flag": null
+ },
+ "prepositions-046": {
+  "en": "“On the verge of” means very close to doing or experiencing something.",
+  "flag": null
+ },
+ "prepositions-047": {
+  "en": "“Come into effect” means start to apply, used for laws and rules.",
+  "flag": null
+ },
+ "prepositions-048": {
+  "en": "“Be under the impression that” means believe something, usually wrongly.",
+  "flag": null
+ },
+ "prepositions-049": {
+  "en": "“On (the) grounds of” means for the reason of.",
+  "flag": null
+ },
+ "prepositions-050": {
+  "en": "“Under no circumstances” means never; at the start of a sentence it triggers inversion: “should you sign”.",
+  "flag": null
+ },
+ "prepositions-051": {
+  "en": "“Run counter to” means go against or contradict.",
+  "flag": null
+ },
+ "prepositions-052": {
+  "en": "“At odds with” means in disagreement or conflict with.",
+  "flag": null
+ },
+ "prepositions-053": {
+  "en": "“At variance with” is a formal phrase meaning different from or in conflict with.",
+  "flag": null
+ },
+ "prepositions-054": {
+  "en": "“In the face of” means when confronted with.",
+  "flag": null
+ },
+ "prepositions-055": {
+  "en": "“On one’s own initiative” means without being told to.",
+  "flag": null
+ },
+ "gerunds-001": {
+  "en": "The verb “enjoy” is followed by a gerund: “enjoy reading”.",
+  "flag": null
+ },
+ "gerunds-002": {
+  "en": "The verb “finish” is followed by a gerund: “finished doing”.",
+  "flag": null
+ },
+ "gerunds-003": {
+  "en": "“Would you mind” is followed by a gerund: “mind opening”.",
+  "flag": null
+ },
+ "gerunds-004": {
+  "en": "The verb “want” is followed by a to-infinitive: “want to buy”.",
+  "flag": null
+ },
+ "gerunds-005": {
+  "en": "The verb “decide” is followed by a to-infinitive: “decided to leave”.",
+  "flag": null
+ },
+ "gerunds-006": {
+  "en": "“Stop + -ing” means end an activity that is happening: stop talking.",
+  "flag": null
+ },
+ "gerunds-007": {
+  "en": "“Stop + to-infinitive” means stop one activity in order to do another: he paused so that he could smoke.",
+  "flag": null
+ },
+ "gerunds-008": {
+  "en": "“Remember + to-infinitive” refers to a future action you must not forget: lock the door when you leave.",
+  "flag": null
+ },
+ "gerunds-009": {
+  "en": "“Remember + -ing” refers to a memory of a past action: I have a memory of meeting him.",
+  "flag": null
+ },
+ "gerunds-010": {
+  "en": "“Try + to-infinitive” means make an effort to do something.",
+  "flag": "“getting” is also correct and natural for advice (“Try getting more sleep”)."
+ },
+ "gerunds-011": {
+  "en": "In “be used to”, “to” is a preposition, so it is followed by a gerund: “used to getting up”.",
+  "flag": null
+ },
+ "gerunds-012": {
+  "en": "“Used to + base verb” describes a past habit or state that is no longer true: “used to work”.",
+  "flag": null
+ },
+ "gerunds-013": {
+  "en": "“Need + -ing” has a passive meaning: the machine needs to be repaired.",
+  "flag": null
+ },
+ "gerunds-014": {
+  "en": "“Can’t stand” (= hate) is followed by a gerund: “can’t stand waiting”. The infinitive “to wait” is not used after it.",
+  "flag": null
+ },
+ "gerunds-015": {
+  "en": "“Suggest” is followed by a gerund, not an infinitive: “suggested taking a taxi”. “Suggested to take” is a common error.",
+  "flag": null
+ },
+ "gerunds-016": {
+  "en": "“Avoid” is always followed by a gerund: “avoided answering”, never “avoided to answer”.",
+  "flag": null
+ },
+ "gerunds-017": {
+  "en": "In “look forward to”, “to” is a preposition, not part of an infinitive, so it takes a gerund: “looking forward to seeing you”, not “to see”.",
+  "flag": null
+ },
+ "gerunds-018": {
+  "en": "The fixed expression “It’s no use” is followed by a gerund: “It’s no use asking him.”",
+  "flag": null
+ },
+ "gerunds-019": {
+  "en": "“Deny” is followed by a gerund: “denied doing anything”, not “denied to do”.",
+  "flag": null
+ },
+ "gerunds-020": {
+  "en": "“Would like” (“I’d like”) is followed by a to-infinitive: “I’d like to see the manager.” Compare plain “like”, which can take a gerund.",
+  "flag": null
+ },
+ "gerunds-021": {
+  "en": "A gerund can act as the subject of a sentence to name an activity in general: “Swimming is my favourite hobby.”",
+  "flag": null
+ },
+ "gerunds-022": {
+  "en": "After a preposition such as “for”, use a gerund: “apologised for being late”.",
+  "flag": null
+ },
+ "gerunds-023": {
+  "en": "After the preposition “for”, use a gerund: “Thank you for helping me.”",
+  "flag": null
+ },
+ "gerunds-024": {
+  "en": "After the preposition “of”, use a gerund: “thinking of changing my job”.",
+  "flag": null
+ },
+ "gerunds-025": {
+  "en": "“Keep” + gerund means continue doing something: “kept working despite the noise”.",
+  "flag": null
+ },
+ "gerunds-026": {
+  "en": "“Discuss” is followed by a gerund: “discussed moving the office”, not “discussed to move”.",
+  "flag": null
+ },
+ "gerunds-027": {
+  "en": "After the preposition “of” in “afraid of”, use a gerund: “afraid of travelling alone”.",
+  "flag": null
+ },
+ "gerunds-028": {
+  "en": "“Forget to do” means not remembering to do something, so it was not done: “I forgot to post the letter” (it is still unposted).",
+  "flag": null
+ },
+ "gerunds-029": {
+  "en": "“Forget doing” refers to a memory of something already done: “I’ll never forget visiting Paris for the first time.”",
+  "flag": null
+ },
+ "gerunds-030": {
+  "en": "After the preposition “in” (“interested in”), use a gerund: “interested in buying a house”.",
+  "flag": null
+ },
+ "gerunds-031": {
+  "en": "“Be worth” is followed by a gerund with a passive meaning: “worth considering” = it should be considered.",
+  "flag": null
+ },
+ "gerunds-032": {
+  "en": "“Resent” takes a gerund; because he receives the blame, use the passive gerund “being blamed”.",
+  "flag": null
+ },
+ "gerunds-033": {
+  "en": "“There’s no point in” is followed by a gerund: “no point in worrying about it”.",
+  "flag": null
+ },
+ "gerunds-034": {
+  "en": "“Can’t help” + gerund means be unable to stop yourself: “I can’t help laughing at his jokes.”",
+  "flag": null
+ },
+ "gerunds-035": {
+  "en": "In “object to”, “to” is a preposition, so a gerund follows: “objected to making the decision alone”.",
+  "flag": null
+ },
+ "gerunds-036": {
+  "en": "The perfect participle “Having + past participle” shows an action completed before the main one: “Having finished the report, he went home.”",
+  "flag": null
+ },
+ "gerunds-037": {
+  "en": "“Admit” takes a gerund; the perfect gerund “having taken” stresses that the taking happened before the admitting.",
+  "flag": null
+ },
+ "gerunds-038": {
+  "en": "“Be worth” is followed by a gerund (“worth ignoring”), not an infinitive or base form.",
+  "flag": "Unnatural sentence: “The evidence is not worth ignoring” is semantically odd; evidence would normally be “worth considering” or “too important to ignore”."
+ },
+ "gerunds-039": {
+  "en": "A present participle clause can show time when its subject is the same as the main clause and active: “Hearing the news, she burst into tears.”",
+  "flag": null
+ },
+ "gerunds-040": {
+  "en": "“Recall” (= remember) is followed by a gerund: “I don’t recall meeting him before.”",
+  "flag": null
+ },
+ "modals-001": {
+  "en": "“Mustn’t” expresses prohibition: it is not allowed or safe. “Needn’t” and “don’t have to” mean it is not necessary, which does not fit.",
+  "flag": null
+ },
+ "modals-002": {
+  "en": "“Can” expresses ability: “I can speak three languages.”",
+  "flag": null
+ },
+ "modals-003": {
+  "en": "“May I…?” is a polite way to ask for permission: “May I open the window?”",
+  "flag": "Two options correct: “Should I open the window?” (offer) is as natural as “May I open the window?” with no context."
+ },
+ "modals-004": {
+  "en": "“Should” gives advice: “You should see a doctor.”",
+  "flag": "Two options correct: “You can see a doctor” is also natural; no context forces advice."
+ },
+ "modals-005": {
+  "en": "“Could” is the past of “can” for general past ability: “She could play the piano when she was six.”",
+  "flag": null
+ },
+ "modals-006": {
+  "en": "“Don’t have to” means it is not necessary, which fits “we have plenty of time”. “Mustn’t” would mean it is forbidden.",
+  "flag": null
+ },
+ "modals-007": {
+  "en": "“May” expresses possibility: “It may rain later”, so taking an umbrella is sensible.",
+  "flag": null
+ },
+ "modals-008": {
+  "en": "“Will” is used for a spontaneous offer to help: “I will help you with that.”",
+  "flag": null
+ },
+ "modals-009": {
+  "en": "“Must” expresses obligation, such as a school rule: “Students must wear a uniform.”",
+  "flag": null
+ },
+ "modals-010": {
+  "en": "“Could you…?” is a polite request: “Could you pass me the salt, please?”",
+  "flag": null
+ },
+ "modals-011": {
+  "en": "“Must” expresses a confident deduction based on evidence: his car is outside, so he must be at home.",
+  "flag": null
+ },
+ "modals-012": {
+  "en": "“Can’t” expresses a confident negative deduction (it is impossible): she looks fine, so she can’t be ill. “Mustn’t” is not used this way in British English.",
+  "flag": null
+ },
+ "modals-013": {
+  "en": "“Should have + past participle” criticises something that was not done: “You should have told me!”",
+  "flag": "Two options correct: “You could have told me! I was worried.” is an equally idiomatic reproach."
+ },
+ "modals-014": {
+  "en": "“Can’t have + past participle” is a confident negative deduction about the past: he’s never late, so he can’t have missed the train.",
+  "flag": null
+ },
+ "modals-015": {
+  "en": "“Should have + past participle” expresses what we expect to have happened by now: “They should have arrived by now.”",
+  "flag": "Two options correct: “They must have arrived by now” (deduction) is as natural as “should have”."
+ },
+ "modals-016": {
+  "en": "“Needn’t have + past participle” means someone did something that was unnecessary: you waited, but I had a key.",
+  "flag": "Two options correct: “You shouldn’t have waited — I had a key” is also natural."
+ },
+ "modals-017": {
+  "en": "“Would you mind + -ing?” is a polite request: “Would you mind closing the door?”",
+  "flag": null
+ },
+ "modals-018": {
+  "en": "“Would rather” + base form means prefer: “I would rather stay at home tonight.”",
+  "flag": null
+ },
+ "modals-019": {
+  "en": "“Had better” (“’d better”) + base form gives strong advice: “You’d better take a coat.”",
+  "flag": null
+ },
+ "modals-020": {
+  "en": "“May not have + past participle” expresses uncertainty about the past: perhaps she did not know about the meeting.",
+  "flag": "Two options correct: “She must not have known” is a standard (especially American) past deduction; “may” is not uniquely right."
+ },
+ "modals-021": {
+  "en": "“Can it be…?” expresses strong doubt or surprise: “Can it be true? I can hardly believe it.”",
+  "flag": null
+ },
+ "modals-022": {
+  "en": "“Could have + past participle” describes something that was possible but did not happen: you were able to warn us earlier but didn’t.",
+  "flag": "Two options correct: “You should have warned us earlier” is as natural as “could have”."
+ },
+ "modals-023": {
+  "en": "“Must be + -ing” is a confident deduction about an action happening now: the light is on, so he must be working late.",
+  "flag": null
+ },
+ "modals-024": {
+  "en": "“Must have + past participle” is a confident deduction about the past: “I must have left my keys at the office.”",
+  "flag": null
+ },
+ "modals-025": {
+  "en": "“Can” expresses ability, here the ability to hear: “I can hear you”, so there is no need to shout.",
+  "flag": null
+ },
+ "modals-026": {
+  "en": "“Mustn’t” expresses prohibition, which fits “It’s illegal”. “Needn’t” and “don’t have to” only mean it is not necessary.",
+  "flag": null
+ },
+ "modals-027": {
+  "en": "“May well” means it is quite likely: “She may well have forgotten the appointment.”",
+  "flag": null
+ },
+ "modals-028": {
+  "en": "“May not” expresses possibility in the negative (perhaps not): “I may not have the time to finish this today.”",
+  "flag": null
+ },
+ "modals-029": {
+  "en": "“Ought to have + past participle” expresses what is expected to have happened: “He ought to have arrived by now.” Only “ought” takes “to” here.",
+  "flag": null
+ },
+ "modals-030": {
+  "en": "“Might as well” means there is no strong reason not to, so do it: “We might as well walk — it’s not far.”",
+  "flag": null
+ },
+ "modals-031": {
+  "en": "“Should have + past participle” means something was the right thing to do but was not done: “You should have asked me.”",
+  "flag": "Two options correct: “You could have asked me — I would have helped” is equally natural."
+ },
+ "modals-032": {
+  "en": "“Can + subject + have + past participle?” expresses doubt or surprise about the past: “Can he have forgotten our appointment?”",
+  "flag": null
+ },
+ "modals-033": {
+  "en": "“Must” expresses an obligation set by rules: “visitors must report to reception”.",
+  "flag": null
+ },
+ "modals-034": {
+  "en": "After “would rather” + a different subject, the verb goes into the past tense with present meaning: “I’d rather you didn’t smoke in here.”",
+  "flag": null
+ },
+ "modals-035": {
+  "en": "“Could not have + past participle” means it was impossible for something to have happened: “He could not have received the message.”",
+  "flag": "Two options correct: “He must not have received the message” is a standard (American) deduction alongside “could not have”."
+ },
+ "modals-036": {
+  "en": "“Should you have…” is an inverted conditional meaning “If you have…”: “Should you have any questions, please ask.”",
+  "flag": null
+ },
+ "modals-037": {
+  "en": "“Ought to” expresses duty or expectation: “The committee ought to reach a decision by Friday.” Only “ought” is followed by “to”.",
+  "flag": null
+ },
+ "modals-038": {
+  "en": "“Should have been” expresses that a past action was right but did not happen: he should have been more careful, but he wasn’t.",
+  "flag": "Two options correct: “He could have been more careful, but he wasn’t” is equally natural."
+ },
+ "modals-039": {
+  "en": "“Need not have + past participle” means someone did something unnecessary: you bothered, but we had already eaten.",
+  "flag": "Two options correct: “You shouldn’t have bothered — we’d already eaten” is idiomatic as well as “need not have”."
+ },
+ "modals-040": {
+  "en": "“Can hardly” means almost impossible: “Such a claim can hardly be taken seriously.”",
+  "flag": null
+ },
+ "modals-041": {
+  "en": "“May well have + past participle” means it is quite likely that something happened: “He may well have been lying all along.”",
+  "flag": null
+ },
+ "modals-042": {
+  "en": "“Should have known better (than to…)” means you were foolish to do something: “I should have known better than to trust him.”",
+  "flag": null
+ },
+ "modals-043": {
+  "en": "“Ought to have + past participle” expresses an expectation about the past: “They ought to have finished by now.” Only “ought” takes “to”.",
+  "flag": null
+ },
+ "modals-044": {
+  "en": "“Might as well” suggests doing something because there is no better option: “You might as well tell him the truth.”",
+  "flag": null
+ },
+ "modals-045": {
+  "en": "“Support” is an ordinary main verb, so its negative uses the auxiliary “does” with a singular subject: “The evidence does not support…”",
+  "flag": null
+ },
+ "modals-046": {
+  "en": "“Should + subject + verb” is an inverted conditional meaning “If…”: “Should the need arise” = if it becomes necessary.",
+  "flag": null
+ },
+ "modals-047": {
+  "en": "“Could have been expected to” describes what it would have been reasonable to expect of him.",
+  "flag": "Sentence relies on a missing “reasonably” (the explanation cites “could reasonably have been expected”); without it the item is unnatural and “must” is also arguable."
+ },
+ "modals-048": {
+  "en": "“Should not” gives advice or a general recommendation: “One should not underestimate the difficulty.”",
+  "flag": "Two options correct: “One must not underestimate the difficulty” is as correct as “should not”."
+ },
+ "modals-049": {
+  "en": "“Ought to be + past participle” is a passive form of “ought to”: “The report ought to be treated with caution.” Only “ought” takes “to”.",
+  "flag": null
+ },
+ "modals-050": {
+  "en": "“May not have + past participle” expresses uncertainty about the past: perhaps she did not realise how serious it was.",
+  "flag": "Two options correct: “She must not have realised” is a standard (American) deduction; “may” is not uniquely right."
+ },
+ "questions-001": {
+  "en": "“Who” is the question word for asking about a person: “Who is your teacher?”",
+  "flag": "Two options correct: “Where is your teacher?” is equally grammatical and natural."
+ },
+ "questions-002": {
+  "en": "“Where” asks about place: “Where do you live?”",
+  "flag": null
+ },
+ "questions-003": {
+  "en": "“When” asks about time: “When do you get up?”",
+  "flag": null
+ },
+ "questions-004": {
+  "en": "“Why” asks for a reason: “Why are you crying?”",
+  "flag": null
+ },
+ "questions-005": {
+  "en": "“How old” is used to ask about age: “How old is your sister?”",
+  "flag": null
+ },
+ "questions-006": {
+  "en": "“Whose” asks who something belongs to: “Whose book is this?”",
+  "flag": "Multiple options correct: “Which book is this?” and “What book is this?” are also fully correct."
+ },
+ "questions-007": {
+  "en": "“How many” asks about the number of countable things: “How many students are there?”",
+  "flag": null
+ },
+ "questions-008": {
+  "en": "“Which” asks for a choice from a limited set of options: “Which colour do you like?”",
+  "flag": null
+ },
+ "questions-009": {
+  "en": "Present simple questions with “you” use the auxiliary “do”: “Do you like coffee?” “Are” cannot be used with the main verb “like”.",
+  "flag": null
+ },
+ "questions-010": {
+  "en": "“She” is third person singular, so the present simple question uses “Does”: “Does she speak English?”",
+  "flag": null
+ },
+ "questions-011": {
+  "en": "“How” asks about the method or means: “How do you go to school? — By bike.”",
+  "flag": null
+ },
+ "questions-012": {
+  "en": "The fixed question for asking about weather is “What is the weather like?”, not “How is the weather like?”",
+  "flag": null
+ },
+ "questions-013": {
+  "en": "“How far” asks about distance: “How far is the station from here?”",
+  "flag": null
+ },
+ "questions-014": {
+  "en": "“How long” asks about duration: “How long does the journey take?”",
+  "flag": null
+ },
+ "questions-015": {
+  "en": "In an indirect question after “Could you tell me…”, use statement word order (subject before verb): “where the bank is”, not “where is the bank”.",
+  "flag": null
+ },
+ "questions-016": {
+  "en": "Indirect questions use statement word order: “Do you know what time it is?”, not “what time is it”.",
+  "flag": null
+ },
+ "questions-017": {
+  "en": "Present perfect questions about experience use “Have”: “Have you ever been to Paris?”",
+  "flag": null
+ },
+ "questions-018": {
+  "en": "“What” asks about an action or thing: “What did you do last night?”",
+  "flag": null
+ },
+ "questions-019": {
+  "en": "A positive statement takes a negative question tag with the same auxiliary: “You’re (are) coming, aren’t you?”",
+  "flag": null
+ },
+ "questions-020": {
+  "en": "A negative statement takes a positive tag with the same auxiliary: “She doesn’t like fish, does she?”",
+  "flag": null
+ },
+ "questions-021": {
+  "en": "Sentences beginning with “Let’s” take the tag “shall we?”: “Let’s go, shall we?”",
+  "flag": null
+ },
+ "questions-022": {
+  "en": "An imperative usually takes the tag “will you?”: “Open the door, will you?”",
+  "flag": null
+ },
+ "questions-023": {
+  "en": "The tag for “I am” is the idiomatic “aren’t I?”: “I’m right, aren’t I?” “Am not I” is not used.",
+  "flag": null
+ },
+ "questions-024": {
+  "en": "“Nobody” makes the sentence negative, so the tag is positive; it also takes “they”: “Nobody came, did they?”",
+  "flag": null
+ },
+ "questions-025": {
+  "en": "“Would you mind if…” is a polite request and is followed by the past tense: “Would you mind if I sat here?”",
+  "flag": null
+ },
+ "questions-026": {
+  "en": "“What” acts as the subject when asking about an event: “What happened to your car?” (no “did” is needed).",
+  "flag": null
+ },
+ "questions-027": {
+  "en": "“Wonder if” means want to know whether: “I wonder if he will accept.”",
+  "flag": "Two options correct: “I wonder what he will accept” is also grammatical (“accept” is transitive)."
+ },
+ "questions-028": {
+  "en": "“Do you think” is inserted into the question, but “who” is still the subject of “will win”, so use the subject form “Who”, not “Whom”.",
+  "flag": null
+ },
+ "questions-029": {
+  "en": "The question is about a past action that did not happen, so use the past simple negative: “Why didn’t you tell me earlier?”",
+  "flag": null
+ },
+ "questions-030": {
+  "en": "“What is it that…?” is a cleft question for emphasis: “What is it that makes you so sure?”",
+  "flag": null
+ },
+ "questions-031": {
+  "en": "“Where” introduces an indirect question about place, with statement word order: “any idea where he went”.",
+  "flag": null
+ },
+ "questions-032": {
+  "en": "“Yesterday” shows past time, so the past simple question uses “Did”: “Did it rain yesterday?”",
+  "flag": null
+ },
+ "questions-033": {
+  "en": "“When” introduces the indirect question with statement word order: “when the meeting starts”. “What time is” would wrongly invert the order.",
+  "flag": null
+ },
+ "questions-034": {
+  "en": "“Which” is used for a choice between a limited number of items, here two: “Which of these two do you prefer?”",
+  "flag": null
+ },
+ "questions-035": {
+  "en": "A negative statement takes a positive tag with the same auxiliary: “You haven’t seen him, have you?”",
+  "flag": null
+ },
+ "questions-036": {
+  "en": "“What was it that…?” is a cleft question for emphasis: “What was it that first attracted you to the job?”",
+  "flag": null
+ },
+ "questions-037": {
+  "en": "“Not only… but (also)…” is a fixed pair; with inversion: “Not only did he apologise, but he also refunded the fee.”",
+  "flag": null
+ },
+ "questions-038": {
+  "en": "“What” introduces the clause and acts as its subject (= the thing that): “Little did she know what awaited her.”",
+  "flag": null
+ },
+ "questions-039": {
+  "en": "“How” introduces an indirect question about method: “clarify how the figures were calculated”.",
+  "flag": null
+ },
+ "questions-040": {
+  "en": "A reported yes/no question uses “whether” or “if”: “He asked whether I had finished the report.”",
+  "flag": null
+ },
+ "questions-041": {
+  "en": "“How do you account for…?” means how do you explain: “How do you account for the discrepancy?”",
+  "flag": null
+ },
+ "questions-042": {
+  "en": "“Who” is the subject of “is to blame”, so the subject form “Who” is needed, not the object form “Whom”.",
+  "flag": "Two options correct: “What is to blame for the delay?” is also fully correct."
+ },
+ "questions-043": {
+  "en": "A clause meaning “whether or not” used as the subject of a sentence must begin with “whether”; “if” cannot start a subject clause.",
+  "flag": null
+ },
+ "questions-044": {
+  "en": "A positive statement (here emphatic “did tell”) takes a negative tag: “You did tell him, didn’t you?”",
+  "flag": null
+ },
+ "questions-045": {
+  "en": "“What reason” is the object of “give”: “What reason did he give for resigning?” “Why” cannot be followed directly by a noun.",
+  "flag": null
+ },
+ "questions-046": {
+  "en": "“What is it that…?” is a cleft question; “what” is the object of “address”: “What is it that the policy fails to address?”",
+  "flag": null
+ },
+ "questions-047": {
+  "en": "“Hardly… when…” is a fixed pattern meaning as soon as: “Hardly had the announcement been made when questions began.” “Than” is used with “no sooner”.",
+  "flag": null
+ },
+ "questions-048": {
+  "en": "“Were + subject + to-infinitive” is an inverted hypothetical conditional meaning “If you were to…”: “Were you to change one thing…”",
+  "flag": null
+ },
+ "questions-049": {
+  "en": "The subject “the question” is singular, so the verb is “is”: “The question is whether…”",
+  "flag": null
+ },
+ "questions-050": {
+  "en": "“What was it that…?” is a cleft question for emphasis: “What was it that alerted you to the problem?”",
+  "flag": "Two options correct: “Who was it that alerted you to the problem?” is equally natural."
+ },
+ "passive-001": {
+  "en": "The past simple passive is “was/were + past participle”: “The letter was posted yesterday.” A letter cannot post itself.",
+  "flag": null
+ },
+ "passive-002": {
+  "en": "The present simple passive is “is/are + past participle”: “English is spoken all over the world.”",
+  "flag": null
+ },
+ "passive-003": {
+  "en": "The future passive is “will be + past participle”: “The bridge will be built next year.”",
+  "flag": null
+ },
+ "passive-004": {
+  "en": "The song was created by someone, so use the past simple passive with the past participle “written”: “was written by the Beatles”.",
+  "flag": null
+ },
+ "passive-005": {
+  "en": "Present simple passive with a plural subject: “are + past participle”: “The rooms are cleaned every day.”",
+  "flag": null
+ },
+ "passive-006": {
+  "en": "The past simple passive is “was + past participle”: “My car was stolen last week.”",
+  "flag": null
+ },
+ "passive-007": {
+  "en": "The future passive is “will be + past participle”: “The homework will be checked tomorrow.”",
+  "flag": null
+ },
+ "passive-008": {
+  "en": "Present simple passive with a plural subject: “These books are printed in China.”",
+  "flag": null
+ },
+ "passive-009": {
+  "en": "“By the boys” shows the agent, so use the past simple passive: “The window was broken by the boys.”",
+  "flag": null
+ },
+ "passive-010": {
+  "en": "Present simple passive for a regular arrangement: “Dinner is served at seven.”",
+  "flag": null
+ },
+ "passive-011": {
+  "en": "“Right now” calls for the present continuous passive, “is being + past participle”: “is being written”.",
+  "flag": null
+ },
+ "passive-012": {
+  "en": "“The streets” is plural and “every morning” shows a routine, so use “are” in the present simple passive.",
+  "flag": null
+ },
+ "passive-013": {
+  "en": "A modal passive is “modal + be + past participle”: “The work must be finished by Friday.”",
+  "flag": null
+ },
+ "passive-014": {
+  "en": "After a modal such as “can”, the passive infinitive is “be + past participle”: “can be solved”.",
+  "flag": null
+ },
+ "passive-015": {
+  "en": "“Yet” calls for the present perfect; the passive form is “has/have been + past participle”: “hasn’t been sent yet”.",
+  "flag": null
+ },
+ "passive-016": {
+  "en": "“He is said to be…” is the personal passive of “It is said that he is…”.",
+  "flag": null
+ },
+ "passive-017": {
+  "en": "“Already” calls for the present perfect; the passive is “have been + past participle”: “have been sold out already”.",
+  "flag": "Active “have sold out already” is correct and more natural (intransitive “sell out”); passive “have been sold out” is awkward."
+ },
+ "passive-018": {
+  "en": "Someone else invited me, so use the past simple passive: “I was invited to the party last night.”",
+  "flag": null
+ },
+ "passive-019": {
+  "en": "“At the moment” calls for the present continuous passive: “The road is being repaired.”",
+  "flag": null
+ },
+ "passive-020": {
+  "en": "A modal passive is “modal + be + past participle”: “Such mistakes can be avoided.”",
+  "flag": "Marked answer wrong: the sentence already contains “be avoided”, so “can be” gives “can be be avoided”; the correct option is “can”."
+ },
+ "passive-021": {
+  "en": "Someone told her the news, so use the past simple passive “was told”: “She was told the news yesterday.”",
+  "flag": null
+ },
+ "passive-022": {
+  "en": "A building is constructed by people, and “in 1920” is past, so use “was constructed”.",
+  "flag": null
+ },
+ "passive-023": {
+  "en": "The future passive is “will be + past participle”: “The results will be announced tomorrow morning.”",
+  "flag": null
+ },
+ "passive-024": {
+  "en": "“Need + gerund” has a passive meaning: “The car needs washing” = the car needs to be washed.",
+  "flag": null
+ },
+ "passive-025": {
+  "en": "“Be believed + to-infinitive” is a fixed passive reporting structure: “He is believed to live abroad.”",
+  "flag": null
+ },
+ "passive-026": {
+  "en": "The board will consider the proposal, so use the future passive: “will be considered”.",
+  "flag": null
+ },
+ "passive-027": {
+  "en": "“He is reported to have left…” is the personal passive of “It is reported that he has left…”.",
+  "flag": null
+ },
+ "passive-028": {
+  "en": "“Since publication” calls for the present perfect; the passive is “have been + past participle”: “have been widely cited”.",
+  "flag": null
+ },
+ "passive-029": {
+  "en": "“Since then” calls for the present perfect; the passive is “has been said”: “Nothing has been said about the incident.”",
+  "flag": null
+ },
+ "passive-030": {
+  "en": "In formal and academic English “data” is treated as plural, so the past passive is “were verified”.",
+  "flag": "Two options correct: “data” is widely used as an uncountable singular (“The data was verified”), and batch item adjectives-036 itself uses “The data is”."
+ },
+ "passive-031": {
+  "en": "The perfect passive infinitive “to have been + past participle” shows a passive action earlier than the verb “is said”: written centuries ago.",
+  "flag": null
+ },
+ "passive-032": {
+  "en": "The issue will be discussed by people, so use the future passive: “will be discussed”.",
+  "flag": null
+ },
+ "passive-033": {
+  "en": "“Dislike” takes a gerund; he is the one kept waiting, so use the passive gerund “being kept”.",
+  "flag": null
+ },
+ "passive-034": {
+  "en": "“Come into effect” is a fixed phrase used in the active voice: “The policy came into effect last month.”",
+  "flag": null
+ },
+ "passive-035": {
+  "en": "The gap needs only the modal, because “not be tolerated” already follows: “should not be tolerated”.",
+  "flag": null
+ },
+ "passive-036": {
+  "en": "“Appear” is intransitive and cannot be passive; it is followed by a perfect passive infinitive: “appears to have been superseded”.",
+  "flag": null
+ },
+ "passive-037": {
+  "en": "“Be met by/with” means to receive a certain reaction; with the plural subject “the reforms”, use “were met”.",
+  "flag": null
+ },
+ "passive-038": {
+  "en": "The subject “a single objection” is singular, so the passive uses “was”: “Not a single objection was raised.”",
+  "flag": null
+ },
+ "passive-039": {
+  "en": "“Be understood to be” is a passive reporting structure meaning it is generally understood that: “The decision is understood to be final.”",
+  "flag": null
+ },
+ "passive-040": {
+  "en": "The present continuous passive with a plural subject is “are being + past participle”: “Measures are being taken.”",
+  "flag": null
+ },
+ "passive-041": {
+  "en": "The singular subject “the report” and “at the time” call for the past passive with “was”: “was widely criticised”.",
+  "flag": null
+ },
+ "passive-042": {
+  "en": "“Little” is the subject; it is known by people, so use the present passive: “Little is known about the causes.”",
+  "flag": null
+ },
+ "passive-043": {
+  "en": "The passive of “ought to” is “ought to be + past participle”: “ought to be treated with caution”.",
+  "flag": "Marked answer wrong: the sentence already contains “to be treated”, so “ought to be” gives “ought to be to be treated”; the correct option is “ought”."
+ },
+ "passive-044": {
+  "en": "“Resent” takes a gerund; he was the one asked, so use the passive gerund “being asked”.",
+  "flag": null
+ },
+ "passive-045": {
+  "en": "Here “prove” is a linking verb meaning turn out to be, so it is active: “The scheme proved to have been a failure.”",
+  "flag": null
+ },
+ "passive-046": {
+  "en": "After a modal, the passive infinitive is “be + past participle”: “The evidence must be examined.”",
+  "flag": null
+ },
+ "passive-047": {
+  "en": "“For a century” up to now calls for the present perfect: “The manuscript has been missing for a century.”",
+  "flag": null
+ },
+ "passive-048": {
+  "en": "“Turn down” means reject; its passive keeps the particle: “The proposal was turned down by the committee.”",
+  "flag": null
+ },
+ "passive-049": {
+  "en": "A negative modal passive is “cannot be + past participle”: “Such claims cannot be substantiated.”",
+  "flag": null
+ },
+ "passive-050": {
+  "en": "The plural subject “the results” and past time call for “were + past participle”: “were disclosed”.",
+  "flag": null
+ },
+ "reported-001": {
+  "en": "When the reporting verb is past (“said”), the tense in reported speech usually moves back: “I am tired” becomes “he was tired”.",
+  "flag": null
+ },
+ "reported-002": {
+  "en": "“Yesterday” becomes “the day before”, and the past simple moves back to the past perfect: “she had seen the film”.",
+  "flag": null
+ },
+ "reported-003": {
+  "en": "In reported speech after a past reporting verb, “will” changes to “would”: “he would come the next day”.",
+  "flag": null
+ },
+ "reported-004": {
+  "en": "A reported yes/no question is introduced by “if” or “whether”: “She asked me if I was busy.”",
+  "flag": null
+ },
+ "reported-005": {
+  "en": "Reported questions use statement word order and back-shift the tense: “where do you live?” becomes “where I lived”.",
+  "flag": null
+ },
+ "reported-006": {
+  "en": "The present perfect moves back to the past perfect in reported speech: “I have finished” becomes “she had finished”.",
+  "flag": null
+ },
+ "reported-007": {
+  "en": "The present perfect continuous moves back to the past perfect continuous: “I have been waiting” becomes “he had been waiting”.",
+  "flag": null
+ },
+ "reported-008": {
+  "en": "The present continuous moves back to the past continuous: “I am going” becomes “she was going”, and “tonight” becomes “that night”.",
+  "flag": null
+ },
+ "reported-009": {
+  "en": "In a reported question after a past reporting verb, the tense moves back: “What time does the train leave?” becomes “what time the train left”.",
+  "flag": null
+ },
+ "reported-010": {
+  "en": "In reported speech after a past reporting verb, the present simple moves back to the past simple: “she left the keys on the table”.",
+  "flag": null
+ },
+ "reported-011": {
+  "en": "After a past reporting verb, “will” changes to “would”: “he would help me later”.",
+  "flag": null
+ },
+ "reported-012": {
+  "en": "“Can” changes to “could” in reported speech: “she could swim when she was five”.",
+  "flag": null
+ },
+ "reported-013": {
+  "en": "A reported yes/no question is introduced by “if” (or “whether”), not “that”: “He asked me if I had seen his wallet.”",
+  "flag": null
+ },
+ "reported-014": {
+  "en": "“Would rather” does not change in reported speech: “She said she would rather stay at home.”",
+  "flag": null
+ },
+ "reported-015": {
+  "en": "The present perfect moves back to the past perfect: “I have never been abroad” becomes “he had never been abroad”.",
+  "flag": null
+ },
+ "reported-016": {
+  "en": "After the past verb “said”, “am” moves back to “was”: “She said she was busy.”",
+  "flag": null
+ },
+ "reported-017": {
+  "en": "A reported yes/no request (“Can you help me?”) uses “ask + if”: “He asked me if I could help him.”",
+  "flag": null
+ },
+ "reported-018": {
+  "en": "Reported commands use “tell + object + to-infinitive”: “She told him to be quiet.”",
+  "flag": null
+ },
+ "reported-019": {
+  "en": "Negative reported requests use “ask + object + not to-infinitive”: “He asked me not to leave the door open.”",
+  "flag": null
+ },
+ "reported-020": {
+  "en": "“Last week” becomes “the previous week”, and the past simple moves back to the past perfect: “she had seen him”.",
+  "flag": null
+ },
+ "reported-021": {
+  "en": "A third conditional in reported speech keeps its form: “if he had had more time”, with “had had” as the past perfect of “have”.",
+  "flag": null
+ },
+ "reported-022": {
+  "en": "The reported question moves back to the past perfect after the past verb “asked”: “whether we had received the documents”.",
+  "flag": null
+ },
+ "reported-023": {
+  "en": "The past perfect shows the taking happened before the admitting: “He admitted he had taken the money.”",
+  "flag": null
+ },
+ "reported-024": {
+  "en": "After a past reporting verb, “will” becomes “would” to express the future in the past: “She promised she would be on time.”",
+  "flag": null
+ },
+ "reported-025": {
+  "en": "“Warn + object + not to-infinitive” is the fixed pattern: “He warned us not to go too close to the edge.”",
+  "flag": null
+ },
+ "reported-026": {
+  "en": "After “suggest that”, use the subjunctive (the base form): “we postpone”, not “will postpone”.",
+  "flag": null
+ },
+ "reported-027": {
+  "en": "After “insist that” used as a demand, use the subjunctive base form “be”: “He insisted that she be present.”",
+  "flag": null
+ },
+ "reported-028": {
+  "en": "The past perfect shows the work was done before the claim: “They claimed they had done the work themselves.”",
+  "flag": null
+ },
+ "reported-029": {
+  "en": "After the past verb “denied”, the earlier situation is in the past perfect: “He denied that he had been involved.”",
+  "flag": null
+ },
+ "reported-030": {
+  "en": "After the past reporting verb “explained”, “is” moves back to “was”: “the delay was unavoidable”.",
+  "flag": null
+ },
+ "reported-031": {
+  "en": "“Will have finished” (future perfect) moves back to “would have finished” in reported speech: “he would have finished the report by then”.",
+  "flag": null
+ },
+ "reported-032": {
+  "en": "“How long have you been working?” becomes past perfect continuous in reported speech: “how long I had been working there”.",
+  "flag": null
+ },
+ "reported-033": {
+  "en": "“Advise + object + to-infinitive” is the fixed pattern: “He advised me to accept the offer.”",
+  "flag": null
+ },
+ "reported-034": {
+  "en": "After the past verb “announced”, the future passive “will be published” moves back to “would be published”.",
+  "flag": null
+ },
+ "reported-035": {
+  "en": "After the past verb “complained”, the present simple moves back to the past: “he didn’t have enough time”.",
+  "flag": null
+ },
+ "reported-036": {
+  "en": "“This morning” becomes “that morning”, and the past simple moves back to the past perfect: “she had posted the letter”.",
+  "flag": null
+ },
+ "reported-037": {
+  "en": "A reported yes/no question is introduced by “whether” or “if”: “He asked me whether I had any experience.”",
+  "flag": null
+ },
+ "reported-038": {
+  "en": "“Would rather” stays the same in reported speech: “She said she would rather not discuss it.”",
+  "flag": null
+ },
+ "reported-039": {
+  "en": "“Offer” is followed by a to-infinitive: “He offered to drive me to the airport.”",
+  "flag": null
+ },
+ "reported-040": {
+  "en": "“Refuse” is followed by a to-infinitive: “They refused to accept the terms.”",
+  "flag": null
+ },
+ "adjectives-001": {
+  "en": "A noun (“girl”) is described by an adjective: “a very beautiful girl”. “Beautifully” is an adverb and “beauty” is a noun.",
+  "flag": null
+ },
+ "adjectives-002": {
+  "en": "-ing adjectives describe the thing that causes a feeling: “an interesting book”. “Interested” describes how a person feels.",
+  "flag": null
+ },
+ "adjectives-003": {
+  "en": "-ed adjectives describe how a person feels: “I was surprised to hear the news.”",
+  "flag": null
+ },
+ "adjectives-004": {
+  "en": "After the linking verb “be”, use an adjective, not an adverb: “The weather is very cold.”",
+  "flag": null
+ },
+ "adjectives-005": {
+  "en": "“Than” follows a comparative; one-syllable “tall” adds -er: “taller than his brother”.",
+  "flag": null
+ },
+ "adjectives-006": {
+  "en": "“The” + superlative compares one thing with all others in a group: “the tallest building in the city”.",
+  "flag": null
+ },
+ "adjectives-007": {
+  "en": "“Than” requires a comparative; “good” is irregular: “better”.",
+  "flag": null
+ },
+ "adjectives-008": {
+  "en": "“The… I have ever made” calls for a superlative; “bad” is irregular: “the worst mistake”.",
+  "flag": null
+ },
+ "adjectives-009": {
+  "en": "“As… as” takes the base form of the adjective: “as tall as her sister”.",
+  "flag": null
+ },
+ "adjectives-010": {
+  "en": "Two-syllable adjectives ending in -y form the comparative with -ier: “easier than”, not “more easy”.",
+  "flag": null
+ },
+ "adjectives-011": {
+  "en": "“Enough” comes after an adjective: “not big enough for six people”.",
+  "flag": null
+ },
+ "adjectives-012": {
+  "en": "“Too + adjective + to-infinitive” means so much that something is impossible: “too hot to drink”.",
+  "flag": null
+ },
+ "adjectives-013": {
+  "en": "“Enough” goes after the adjective it modifies: “tall enough to reach”, not “enough tall”.",
+  "flag": null
+ },
+ "adjectives-014": {
+  "en": "A noun is modified by an adjective: “a serious problem”. “Seriously” is an adverb.",
+  "flag": null
+ },
+ "adjectives-015": {
+  "en": "-ing adjectives describe what causes the feeling: “The film was so boring that I fell asleep.” “Bored” describes the person.",
+  "flag": null
+ },
+ "adjectives-016": {
+  "en": "After the linking verb “are” (modified by “equally”), use an adjective: “equally attractive”.",
+  "flag": null
+ },
+ "adjectives-017": {
+  "en": "“Be unaware of” means not to know about something: “He was unaware of the risk involved.”",
+  "flag": null
+ },
+ "adjectives-018": {
+  "en": "After the linking verb “is”, use an adjective: “Timing is crucial” (= extremely important).",
+  "flag": null
+ },
+ "adjectives-019": {
+  "en": "“Be consistent with” means to agree with or match: “The results were consistent with our expectations.”",
+  "flag": null
+ },
+ "adjectives-020": {
+  "en": "A noun is modified by an adjective: “a rare opportunity”. “Rarely” is an adverb.",
+  "flag": null
+ },
+ "adjectives-021": {
+  "en": "“The + comparative…, the + comparative…” shows two things changing together: “The more you read, the richer your vocabulary becomes.”",
+  "flag": null
+ },
+ "adjectives-022": {
+  "en": "“Be proud of” means feel pleased about your achievements: “He is proud of his achievements.”",
+  "flag": null
+ },
+ "adjectives-023": {
+  "en": "“Be good at” means be skilled in: “She is good at dealing with complaints.” “Well” is an adverb.",
+  "flag": null
+ },
+ "adjectives-024": {
+  "en": "“Than” requires a comparative; “bad” is irregular: “worse than we had hoped”.",
+  "flag": null
+ },
+ "adjectives-025": {
+  "en": "“The… available” calls for a superlative; “simple” takes -est: “the simplest solution”.",
+  "flag": null
+ },
+ "adjectives-026": {
+  "en": "“Be sensitive to” means easily upset or affected by: “He is sensitive to criticism.” “Sensibly” means in a reasonable way.",
+  "flag": null
+ },
+ "adjectives-027": {
+  "en": "“Be similar to” means alike: “The proposal is similar to the one we rejected.”",
+  "flag": null
+ },
+ "adjectives-028": {
+  "en": "“Be consistent with” means agree with: “The findings are consistent with previous research.” “Accordance” needs “in… with”.",
+  "flag": null
+ },
+ "adjectives-029": {
+  "en": "“Be reluctant to-infinitive” means be unwilling to do something: “He was reluctant to admit his mistake.”",
+  "flag": null
+ },
+ "adjectives-030": {
+  "en": "“Far from + adjective” means not at all: “The evidence is far from conclusive.”",
+  "flag": null
+ },
+ "adjectives-031": {
+  "en": "“Mutually exclusive” is a fixed collocation meaning they cannot both be true: “The two theories are mutually exclusive.”",
+  "flag": null
+ },
+ "adjectives-032": {
+  "en": "“Be open to interpretation” means it can be understood in different ways.",
+  "flag": null
+ },
+ "adjectives-033": {
+  "en": "“Be optimistic about” means hopeful about: “She was optimistic about the outcome.”",
+  "flag": null
+ },
+ "adjectives-034": {
+  "en": "Long adjectives form the comparative with “more” + base form: “far more complex than it appears”.",
+  "flag": null
+ },
+ "adjectives-035": {
+  "en": "“Be capable of + gerund” means having the ability to do something: “He is capable of taking risks.”",
+  "flag": null
+ },
+ "adjectives-036": {
+  "en": "“Be prone to” means likely to suffer from something negative: “The data is prone to error.”",
+  "flag": null
+ },
+ "adjectives-037": {
+  "en": "“Be worthy of” means deserve: “The claim is worthy of scrutiny.” “Worth” is not followed by “of”.",
+  "flag": null
+ },
+ "adjectives-038": {
+  "en": "After the linking verb “was” we need an adjective; the pattern is “be different from” (meaning not the same as). “Differently” is an adverb and cannot follow “be”.",
+  "flag": null
+ },
+ "adjectives-039": {
+  "en": "After “was” we need an adjective, and the pattern is “be ineligible for” (not qualified for). “Ineligibly” is an adverb and “ineligibility” is a noun.",
+  "flag": "Both “ineligible” and “eligible” produce correct, natural sentences; nothing in the sentence decides between them."
+ },
+ "adjectives-040": {
+  "en": "“Be free of” is a fixed adjective pattern meaning “without” or “not containing”: “free of serious errors”. “Freely” is an adverb and “freedom” is a noun.",
+  "flag": null
+ },
+ "nouns-001": {
+  "en": "“Child” has an irregular plural, “children”; the plural verb “are” needs it. “Childs” and “childrens” are not English words.",
+  "flag": null
+ },
+ "nouns-002": {
+  "en": "“Woman” has an irregular plural, “women”, needed after “three”. “Womans” and “womens” do not exist.",
+  "flag": null
+ },
+ "nouns-003": {
+  "en": "“Bread” is an uncountable noun, so it has no plural and cannot take “a”: “some bread”.",
+  "flag": null
+ },
+ "nouns-004": {
+  "en": "“Advice” is uncountable, so we count it with a unit noun; after “two” the unit noun is plural: “two pieces of advice”.",
+  "flag": null
+ },
+ "nouns-005": {
+  "en": "“Key” ends in a vowel + “y”, so the plural simply adds -s: “keys”. The plural verb “are” confirms a plural noun.",
+  "flag": null
+ },
+ "nouns-006": {
+  "en": "“Furniture” is an uncountable noun: it has no plural form and cannot take “a”, so “a lot of new furniture”.",
+  "flag": null
+ },
+ "nouns-007": {
+  "en": "“Advice” is uncountable, so it has no plural and cannot take “an”: “some useful advice”.",
+  "flag": null
+ },
+ "nouns-008": {
+  "en": "“Information” is an uncountable noun, so it never takes -s or “an”: “some information”.",
+  "flag": null
+ },
+ "nouns-009": {
+  "en": "“Weather” is an uncountable noun, so it takes “the” here but never “a” or a plural -s.",
+  "flag": null
+ },
+ "nouns-010": {
+  "en": "“Progress” is uncountable, so it has no plural and no “a”; “make progress” is the usual collocation.",
+  "flag": null
+ },
+ "nouns-011": {
+  "en": "“Milk” is uncountable, so we count it with a container noun; after “two” that noun is plural: “two bottles of milk”.",
+  "flag": null
+ },
+ "nouns-012": {
+  "en": "“Tooth” has the irregular plural “teeth”.",
+  "flag": "With plural “teeth” the singular verb “hurts” is ungrammatical (“My teeth hurt”), and “tooth” is not offered; no option gives a correct sentence."
+ },
+ "nouns-013": {
+  "en": "“Children” is already the plural of “child”, so it takes “are”; adding -s (“childrens”) is wrong.",
+  "flag": null
+ },
+ "nouns-014": {
+  "en": "Shoes are counted in pairs; after “two” the unit noun is plural: “two pairs of shoes”.",
+  "flag": null
+ },
+ "nouns-015": {
+  "en": "When “paper” means the material, it is uncountable, so it takes “some” and a singular verb: “some paper”.",
+  "flag": null
+ },
+ "nouns-016": {
+  "en": "After the article “the” we need a noun: “the difference of/between”. “Differ” is a verb and “different” an adjective.",
+  "flag": null
+ },
+ "nouns-017": {
+  "en": "A possessive determiner like “His” must be followed by a noun: “his objection to”. “Objective” here would change the meaning.",
+  "flag": null
+ },
+ "nouns-018": {
+  "en": "“A sharp” (article + adjective) must be followed by a singular noun: “a sharp decline in profits”.",
+  "flag": null
+ },
+ "nouns-019": {
+  "en": "“A marked” (article + adjective) needs a singular noun: “a marked reduction in crime”. “Reduce” is a verb.",
+  "flag": null
+ },
+ "nouns-020": {
+  "en": "A possessive determiner like “Her” must be followed by a noun: “her assessment of the situation”.",
+  "flag": null
+ },
+ "nouns-021": {
+  "en": "After “the” we need a noun: “the accuracy of the results”. “Accurateness” is rare and unidiomatic.",
+  "flag": null
+ },
+ "nouns-022": {
+  "en": "After “an” we need a singular noun beginning with a vowel sound: “reach an agreement”, a common collocation.",
+  "flag": null
+ },
+ "nouns-023": {
+  "en": "After “the” we need a noun: “the similarity of the two theories”. “Similarly” is an adverb.",
+  "flag": null
+ },
+ "nouns-024": {
+  "en": "A possessive determiner like “His” needs a noun: “his application for the job”.",
+  "flag": null
+ },
+ "nouns-025": {
+  "en": "After “the” we need a noun: “the reliability of the evidence”. “Reliable” is an adjective and “reliably” an adverb.",
+  "flag": null
+ },
+ "nouns-026": {
+  "en": "After “the” we need a noun: “the interpretation of the findings”. “Interpret” is a verb.",
+  "flag": null
+ },
+ "nouns-027": {
+  "en": "“Little” goes with an uncountable noun and a singular verb (“There is”): “little prospect of”, meaning little chance of.",
+  "flag": null
+ },
+ "nouns-028": {
+  "en": "After “the” we need a noun: “the implementation of the policy”. “Implement” is the verb.",
+  "flag": null
+ },
+ "nouns-029": {
+  "en": "We need an uncountable noun after “considerable”: “expertise” means specialist knowledge. “Expert” is countable and would need “an”.",
+  "flag": null
+ },
+ "nouns-030": {
+  "en": "After “the” we need a noun: “the distinction between the two”. “Distinctive” and “distinct” are adjectives.",
+  "flag": null
+ },
+ "nouns-031": {
+  "en": "After “the” we need a noun: “the viability of the project”, meaning whether it can succeed.",
+  "flag": null
+ },
+ "nouns-032": {
+  "en": "After “a” we need a singular noun: “a shift in demand”. “Shifts” is plural and cannot follow “a”.",
+  "flag": null
+ },
+ "nouns-033": {
+  "en": "After “the” we need a noun: “the analysis of the data”. “Analyse” is the verb.",
+  "flag": null
+ },
+ "nouns-034": {
+  "en": "A possessive determiner like “His” needs a noun: “his refutation of the argument”.",
+  "flag": null
+ },
+ "nouns-035": {
+  "en": "After “the” we need a noun: “the scarcity of resources”. “Scarcely” is an adverb meaning “hardly”.",
+  "flag": null
+ },
+ "nouns-036": {
+  "en": "“Concern” meaning worry is used as an uncountable noun here, matching the singular “There is”: “growing concern about”.",
+  "flag": null
+ },
+ "nouns-037": {
+  "en": "After “the” we need a noun: “the feasibility of the scheme”. “Feasible” is an adjective.",
+  "flag": null
+ },
+ "nouns-038": {
+  "en": "“An eye for detail” is a fixed expression meaning a sharp ability to notice small things; it uses singular “eye”.",
+  "flag": null
+ },
+ "nouns-039": {
+  "en": "“The content of” (what it contains) matches the singular verb “is”. “Contents” would need “are”, and “contain” is a verb.",
+  "flag": null
+ },
+ "nouns-040": {
+  "en": "“There is no doubt that…” is a fixed expression meaning it is certain; “no” here takes singular uncountable “doubt”.",
+  "flag": null
+ },
+ "adverbs-001": {
+  "en": "To describe how she did the job we need an adverb modifying the verb: “well”. “Good” is an adjective.",
+  "flag": null
+ },
+ "adverbs-002": {
+  "en": "An adverb modifies the verb “drives”: “very carefully”. “Careful” is an adjective.",
+  "flag": null
+ },
+ "adverbs-003": {
+  "en": "“Late” is both an adjective and an adverb meaning not on time: “arrived late”. “Lately” means “recently”, a different meaning.",
+  "flag": "“They arrived later.” is also a fully correct sentence, so two options work."
+ },
+ "adverbs-004": {
+  "en": "“Lately” means “recently” and is typical with the present perfect: “I haven't seen him lately”. “Late” means not on time.",
+  "flag": null
+ },
+ "adverbs-005": {
+  "en": "“Than” signals a comparative; “hard” is both adjective and adverb, so its comparative is “harder”. “Hardly” means “almost not”.",
+  "flag": null
+ },
+ "adverbs-006": {
+  "en": "“Hardly” means “almost not”: “I can hardly hear you”. “Hard” would mean with effort and does not fit.",
+  "flag": null
+ },
+ "adverbs-007": {
+  "en": "An adverb is needed to modify the verb “finished”: “quickly”. “Quick” is an adjective.",
+  "flag": null
+ },
+ "adverbs-008": {
+  "en": "An adverb modifies the verb “sings”: “beautifully”. “Beautiful” is an adjective.",
+  "flag": null
+ },
+ "adverbs-009": {
+  "en": "A past participle like “researched” is modified by an adverb: “thoroughly researched”.",
+  "flag": null
+ },
+ "adverbs-010": {
+  "en": "A sentence adverb at the start comments on the whole sentence: “Unfortunately, the plan did not work.”",
+  "flag": null
+ },
+ "adverbs-011": {
+  "en": "An adverb modifies the past participle “injured”: “seriously injured”.",
+  "flag": null
+ },
+ "adverbs-012": {
+  "en": "An adverb modifies the adjective “aware”: “fully aware of”. “Full” is an adjective.",
+  "flag": null
+ },
+ "adverbs-013": {
+  "en": "An adverb modifies the adjective “unexpected”: “completely unexpected”.",
+  "flag": null
+ },
+ "adverbs-014": {
+  "en": "An adverb modifies the verb “admitted”: “eventually” means in the end, after some time.",
+  "flag": null
+ },
+ "adverbs-015": {
+  "en": "An adverb modifies the verb “handled”: “professionally”. “Professional” is an adjective.",
+  "flag": null
+ },
+ "adverbs-016": {
+  "en": "An adverb modifies the past participle “delayed”: “slightly delayed”.",
+  "flag": null
+ },
+ "adverbs-017": {
+  "en": "“Arguably” is a sentence adverb meaning “it can be argued that”; it softens the claim “the best candidate”.",
+  "flag": null
+ },
+ "adverbs-018": {
+  "en": "A frequency adverb goes after “was” to describe habit: “She was usually late.” “Usual” is an adjective and would need “as usual”.",
+  "flag": null
+ },
+ "adverbs-019": {
+  "en": "An adverb modifies the verb “differ”: “differ fundamentally” means differ in basic ways.",
+  "flag": null
+ },
+ "adverbs-020": {
+  "en": "An adverb modifies the verb “responded”: “responded defensively”.",
+  "flag": null
+ },
+ "adverbs-021": {
+  "en": "An adverb modifies the past participle “funded”: “adequately funded”.",
+  "flag": null
+ },
+ "adverbs-022": {
+  "en": "An adverb modifies the verb “spoke”: “spoke openly” means honestly, without hiding anything.",
+  "flag": null
+ },
+ "adverbs-023": {
+  "en": "An adverb modifies the adjective “weak”: “notoriously” means famously, in a bad way.",
+  "flag": null
+ },
+ "adverbs-024": {
+  "en": "An adverb modifies the adjective “consistent”: “remarkably consistent”.",
+  "flag": null
+ },
+ "adverbs-025": {
+  "en": "An adverb modifies the past participle “criticised”: “widely criticised” means criticised by many people.",
+  "flag": null
+ },
+ "adverbs-026": {
+  "en": "An adverb modifies the adjective “unfounded”: “entirely unfounded”.",
+  "flag": null
+ },
+ "adverbs-027": {
+  "en": "An adverb modifies the past participle “regarded”: “generally regarded as” means most people consider.",
+  "flag": null
+ },
+ "adverbs-028": {
+  "en": "An adverb modifies the past participle “reported”: “accurately reported”.",
+  "flag": null
+ },
+ "adverbs-029": {
+  "en": "“Grossly” is an adverb meaning extremely or seriously, typically with negative verbs: “grossly underestimated”.",
+  "flag": null
+ },
+ "adverbs-030": {
+  "en": "An adverb modifies the participle “related”: “closely related” is a fixed collocation.",
+  "flag": null
+ },
+ "adverbs-031": {
+  "en": "An adverb modifies the past participle “implemented”: “poorly implemented”.",
+  "flag": null
+ },
+ "adverbs-032": {
+  "en": "An adverb modifies the adjective “surprised”: “utterly” means completely.",
+  "flag": null
+ },
+ "adverbs-033": {
+  "en": "An adverb modifies the adjective “sound”: “theoretically sound” means valid in theory.",
+  "flag": null
+ },
+ "adverbs-034": {
+  "en": "“Largely” is an adverb meaning “to a great extent”: “largely responsible”. “Large” is an adjective.",
+  "flag": null
+ },
+ "adverbs-035": {
+  "en": "An adverb modifies the adjective “successful”: “partially” means partly. “Partial” is an adjective.",
+  "flag": null
+ },
+ "articles-001": {
+  "en": "We use “an” before a vowel sound; “elephant” begins with a vowel sound, so “an elephant”.",
+  "flag": null
+ },
+ "articles-002": {
+  "en": "“Teacher” begins with a consonant sound, so we use “a”; jobs take the indefinite article: “She is a teacher.”",
+  "flag": null
+ },
+ "articles-003": {
+  "en": "We use “the” with things that are unique: there is only one sun, so “The sun”.",
+  "flag": null
+ },
+ "articles-004": {
+  "en": "“Go to school” refers to the activity of studying, so no article is used.",
+  "flag": null
+ },
+ "articles-005": {
+  "en": "When we talk about playing a musical instrument we normally use “the”: “play the piano”.",
+  "flag": null
+ },
+ "articles-006": {
+  "en": "“Music” in general is an uncountable noun used generically, so it takes no article: “I like music.”",
+  "flag": null
+ },
+ "articles-007": {
+  "en": "“Apple” begins with a vowel sound, so we use “an apple”.",
+  "flag": null
+ },
+ "articles-008": {
+  "en": "“The” refers to a specific cat that the listener can identify.",
+  "flag": "No context identifies a particular cat; “A cat is sleeping on the sofa” is equally correct."
+ },
+ "articles-009": {
+  "en": "Names of meals normally take no article: “have breakfast”.",
+  "flag": null
+ },
+ "articles-010": {
+  "en": "“Go to bed” is a fixed expression with no article.",
+  "flag": null
+ },
+ "articles-011": {
+  "en": "The “h” in “honest” is silent, so the word begins with a vowel sound and takes “an”.",
+  "flag": null
+ },
+ "articles-012": {
+  "en": "The “h” in “hour” is silent, so it begins with a vowel sound: “an hour”.",
+  "flag": null
+ },
+ "articles-013": {
+  "en": "Superlatives such as “best” take “the”: “the best book I've read”.",
+  "flag": null
+ },
+ "articles-014": {
+  "en": "“The” + adjective refers to a whole group of people: “the rich” means rich people.",
+  "flag": null
+ },
+ "articles-015": {
+  "en": "With a singular countable noun the pattern is “such a/an + adjective + noun”.",
+  "flag": "Marked answer is wrong: “place” is singular countable, so the correct sentence is “such a beautiful place”; the explanation itself admits this."
+ },
+ "articles-016": {
+  "en": "“Only” meaning “the single one” takes “the”: “the only child”.",
+  "flag": null
+ },
+ "articles-017": {
+  "en": "When a unique position or title follows verbs like “elect” or “appoint”, no article is used: “elected president”.",
+  "flag": null
+ },
+ "articles-018": {
+  "en": "Some proper names of famous structures take “the”: “the Great Wall”.",
+  "flag": null
+ },
+ "articles-019": {
+  "en": "Names of individual mountains take no article: “Mount Everest”. Mountain ranges, however, take “the”.",
+  "flag": null
+ },
+ "articles-020": {
+  "en": "“Pair” is a singular countable noun in “a pair of”, and “new” begins with a consonant sound, so “a new pair of shoes”.",
+  "flag": null
+ },
+ "articles-021": {
+  "en": "With musical instruments we normally use “the”: “plays the violin”.",
+  "flag": null
+ },
+ "articles-022": {
+  "en": "“Life” in a general sense is uncountable and takes no article.",
+  "flag": null
+ },
+ "articles-023": {
+  "en": "Ordinal numbers such as “first” take “the”: “the first to arrive”.",
+  "flag": null
+ },
+ "articles-024": {
+  "en": "Country names that are plural or contain words like “Kingdom” take “the”: “the Netherlands”, “the Philippines”.",
+  "flag": null
+ },
+ "articles-025": {
+  "en": "Many common illnesses and pains take “a”: “a headache”, “a cold”.",
+  "flag": null
+ },
+ "articles-026": {
+  "en": "“Go to work” is a fixed expression with no article.",
+  "flag": null
+ },
+ "articles-027": {
+  "en": "“The” is used because the noun is defined by the clause “you gave me”; “information” is uncountable, so “an” is impossible.",
+  "flag": null
+ },
+ "articles-028": {
+  "en": "“Unique” begins with the consonant sound /j/, so it takes “a”, not “an”.",
+  "flag": null
+ },
+ "articles-029": {
+  "en": "Abstract uncountable nouns used in a general sense take no article: “Unemployment has risen.”",
+  "flag": null
+ },
+ "articles-030": {
+  "en": "“University” begins with the consonant sound /j/, so it takes “a”.",
+  "flag": null
+ },
+ "articles-031": {
+  "en": "Names of mountain ranges take “the”: “the Alps”.",
+  "flag": null
+ },
+ "articles-032": {
+  "en": "Most country names take no article: “Japan”.",
+  "flag": null
+ },
+ "articles-033": {
+  "en": "Names of sports and games take no article: “play basketball”.",
+  "flag": null
+ },
+ "articles-034": {
+  "en": "The structure “the + comparative…, the + comparative” shows that two things change together: “The more…, the better…”.",
+  "flag": null
+ },
+ "articles-035": {
+  "en": "Ordinal numbers like “first” take “the”: “the first person to complain”.",
+  "flag": null
+ },
+ "comparatives-001": {
+  "en": "“Than” requires a comparative; long adjectives like “interesting” form it with “more”: “more interesting”.",
+  "flag": null
+ },
+ "comparatives-002": {
+  "en": "One-syllable adverbs like “fast” add -er for the comparative: “faster than”.",
+  "flag": null
+ },
+ "comparatives-003": {
+  "en": "“The… of the year” signals a superlative; “good” is irregular: “good, better, best”.",
+  "flag": null
+ },
+ "comparatives-004": {
+  "en": "In “as… as” comparisons the base form of the adjective is used: “as tall as”.",
+  "flag": null
+ },
+ "comparatives-005": {
+  "en": "“Bad” has an irregular comparative, “worse”; “badder” does not exist.",
+  "flag": null
+ },
+ "comparatives-006": {
+  "en": "Long adjectives form the comparative with “more”: “more expensive”.",
+  "flag": null
+ },
+ "comparatives-007": {
+  "en": "In negative comparisons “not so… as” can be used.",
+  "flag": "“As” is equally correct: “not as clever as” is the more common form, so two options are fully correct."
+ },
+ "comparatives-008": {
+  "en": "Superlatives such as “easiest” take “the”: “the easiest question”.",
+  "flag": null
+ },
+ "comparatives-009": {
+  "en": "To intensify a comparative we use “much”, not “very”: “much older than”.",
+  "flag": null
+ },
+ "comparatives-010": {
+  "en": "“Long” is one syllable, so the comparative adds -er: “longer than”.",
+  "flag": null
+ },
+ "comparatives-011": {
+  "en": "The structure “the + comparative…, the + comparative” shows parallel change: “The more you read, the more you learn.”",
+  "flag": null
+ },
+ "comparatives-012": {
+  "en": "“Much” can intensify a comparative (“much more difficult”); “very” cannot.",
+  "flag": null
+ },
+ "comparatives-013": {
+  "en": "When comparing exactly two, we use “the + comparative”: “the taller of the two”.",
+  "flag": null
+ },
+ "comparatives-014": {
+  "en": "“Than” requires a comparative: “older than”. “Old” is one syllable, so it adds -er.",
+  "flag": null
+ },
+ "comparatives-015": {
+  "en": "Superlatives take “the”; “by far” strengthens them: “by far the best option”.",
+  "flag": null
+ },
+ "comparatives-016": {
+  "en": "“The + comparative…, the + comparative” shows two things changing together: “the earlier…, the lower…”.",
+  "flag": null
+ },
+ "comparatives-017": {
+  "en": "“Than” requires a comparative; “hard” is both adjective and adverb, with the comparative “harder”.",
+  "flag": null
+ },
+ "comparatives-018": {
+  "en": "“Far” can intensify a comparative (“far more useful”); “very”, “so” and “too” cannot.",
+  "flag": null
+ },
+ "comparatives-019": {
+  "en": "“No + comparative + than” means “not at all more”: “no better than” means the same or worse.",
+  "flag": null
+ },
+ "comparatives-020": {
+  "en": "Adverbs ending in -ly form the comparative with “more”: “more fluently than”.",
+  "flag": null
+ },
+ "comparatives-021": {
+  "en": "“A lot” can intensify a comparative: “a lot easier”. “Much more easier” is a double comparative, and “very” cannot modify a comparative.",
+  "flag": null
+ },
+ "comparatives-022": {
+  "en": "“The… we face” signals a superlative; long adjectives use “most”: “the most important”.",
+  "flag": null
+ },
+ "comparatives-023": {
+  "en": "“Much” intensifies comparatives with “less” as well as “more”: “much less experienced”. “Very” cannot modify a comparative.",
+  "flag": null
+ },
+ "comparatives-024": {
+  "en": "“Far” intensifies a comparative, and “than” requires one: “far more reliable than”.",
+  "flag": null
+ },
+ "comparatives-025": {
+  "en": "A negative word + comparative gives a superlative meaning: “Nothing is better than…” means it is the best.",
+  "flag": null
+ },
+ "comparatives-026": {
+  "en": "Degree adverbs like “significantly” can modify a comparative: “significantly more capable”. “Very” cannot.",
+  "flag": null
+ },
+ "comparatives-027": {
+  "en": "“Preferable” already has a comparative meaning, so it is intensified with “far”, not “very”: “far preferable to”.",
+  "flag": null
+ },
+ "comparatives-028": {
+  "en": "“No more + adjective + than” means “not more… than”: “no more effective than the old one”.",
+  "flag": null
+ },
+ "comparatives-029": {
+  "en": "“By far” is used to intensify superlatives: “by far the most qualified”. “Very” and “far” alone cannot precede “the most”.",
+  "flag": null
+ },
+ "comparatives-030": {
+  "en": "An adverb is needed to modify the comparative “better”: “substantially better”. “Substantial” is an adjective.",
+  "flag": null
+ },
+ "comparatives-031": {
+  "en": "An adverb modifies the comparative: “considerably more complex”. “Considerable” is an adjective.",
+  "flag": null
+ },
+ "comparatives-032": {
+  "en": "“Than” needs a comparative; “Few things are more important than…” gives a near-superlative meaning.",
+  "flag": null
+ },
+ "comparatives-033": {
+  "en": "“Far and away” is a fixed phrase that intensifies superlatives: “far and away the best”.",
+  "flag": null
+ },
+ "comparatives-034": {
+  "en": "An adverb modifies the comparative: “infinitely more thorough”. “Infinite” is an adjective.",
+  "flag": null
+ },
+ "comparatives-035": {
+  "en": "“Than” requires a comparative; “alike” forms it with “more”: “more alike than they appear”.",
+  "flag": null
+ },
+ "discourse-001": {
+  "en": "“However” shows contrast: going out is unexpected given the rain. “Therefore” would wrongly suggest the rain caused it.",
+  "flag": null
+ },
+ "discourse-002": {
+  "en": "“Nevertheless” introduces a contrast with what is expected: tired, but still working. “Therefore” shows result, which is illogical here.",
+  "flag": null
+ },
+ "discourse-003": {
+  "en": "“Therefore” shows result: hard study led to passing. “Although” and “unless” are conjunctions and cannot follow a semicolon like this.",
+  "flag": null
+ },
+ "discourse-004": {
+  "en": "“Finally” introduces the last point in a sequence. “At last” means after a long wait, not the last point.",
+  "flag": "“Lastly” is also fully correct for introducing a final point, so two options work."
+ },
+ "discourse-005": {
+  "en": "“Then” shows the next step in a sequence: first…, then…. “Than” is used in comparisons.",
+  "flag": null
+ },
+ "discourse-006": {
+  "en": "“First of all” introduces the first point. “At first” means “in the beginning” and contrasts with a later change.",
+  "flag": null
+ },
+ "discourse-007": {
+  "en": "“Apart from” means “in addition to” or “except for” and is followed by a noun phrase. “Except” alone does not fit at the start here.",
+  "flag": "“Besides” also means “in addition to” and gives an equally correct sentence."
+ },
+ "discourse-008": {
+  "en": "“On the whole” is a fixed phrase meaning “generally”; it requires “the”.",
+  "flag": null
+ },
+ "discourse-009": {
+  "en": "“However” shows contrast: failing but still learning. “Therefore” and “so” would wrongly show result.",
+  "flag": null
+ },
+ "discourse-010": {
+  "en": "“Furthermore” adds another point to what has already been said.",
+  "flag": "With no preceding context, “However” or “Therefore” are just as correct; nothing in the sentence makes “Furthermore” the only answer."
+ },
+ "discourse-011": {
+  "en": "“In short” is a fixed phrase meaning “to summarise briefly”; the other forms do not exist.",
+  "flag": null
+ },
+ "discourse-012": {
+  "en": "“Consequently” shows result: the failure caused the loss of money. “However” would show contrast.",
+  "flag": null
+ },
+ "discourse-013": {
+  "en": "A sentence adverb is needed at the start to comment on the whole clause: “Unfortunately, …”.",
+  "flag": null
+ },
+ "discourse-014": {
+  "en": "“On the contrary” is the fixed phrase used to reject a previous idea and state the opposite.",
+  "flag": null
+ },
+ "discourse-015": {
+  "en": "“To conclude” is the fixed infinitive phrase for introducing a summary or conclusion.",
+  "flag": null
+ },
+ "discourse-016": {
+  "en": "The sentence adverb “Arguably” means “it can be argued”, softening the claim.",
+  "flag": null
+ },
+ "discourse-017": {
+  "en": "“Nevertheless” introduces a contrast: limited, but still useful. “Moreover” would add a similar point instead.",
+  "flag": null
+ },
+ "discourse-018": {
+  "en": "“In essence” is a fixed phrase meaning “basically” or “at heart”.",
+  "flag": null
+ },
+ "discourse-019": {
+  "en": "“Admittedly” is a sentence adverb used to concede a weakness: “Admittedly, the sample was too small.”",
+  "flag": null
+ },
+ "discourse-020": {
+  "en": "“Taken together” uses a past participle because the results are considered together (passive meaning), meaning “considered as a whole”.",
+  "flag": null
+ },
+ "discourse-021": {
+  "en": "“Ultimately” is a sentence adverb meaning “in the end” or “fundamentally”.",
+  "flag": null
+ },
+ "discourse-022": {
+  "en": "“All in all” is a fixed phrase meaning “considering everything”. “In all” means “in total”.",
+  "flag": null
+ },
+ "discourse-023": {
+  "en": "“To date” is a fixed phrase meaning “up to now”, often with the present perfect.",
+  "flag": null
+ },
+ "discourse-024": {
+  "en": "“In effect” is a fixed phrase meaning “in practice” or “in reality”.",
+  "flag": null
+ },
+ "discourse-025": {
+  "en": "“If anything” introduces a statement suggesting the opposite of what was expected, or something stronger.",
+  "flag": null
+ },
+ "discourse-026": {
+  "en": "“By and large” is a fixed phrase meaning “generally” or “on the whole”.",
+  "flag": null
+ },
+ "discourse-027": {
+  "en": "“That said” is a fixed phrase meaning “even so”; it introduces a point that qualifies what came before.",
+  "flag": null
+ },
+ "discourse-028": {
+  "en": "“With hindsight” means “looking back after the event”.",
+  "flag": "“In hindsight” is equally correct and common, so two options are fully correct."
+ },
+ "discourse-029": {
+  "en": "“Significantly” works as a sentence adverb meaning “it is worth noting that”.",
+  "flag": null
+ },
+ "discourse-030": {
+  "en": "“On balance” is a fixed phrase meaning “after considering all the arguments”.",
+  "flag": null
+ },
+ "conjunctions-001": {
+  "en": "“And” joins two things that are both true: liking tea and liking coffee.",
+  "flag": null
+ },
+ "conjunctions-002": {
+  "en": "“But” shows contrast: being tired would normally stop him, yet he keeps working.",
+  "flag": null
+ },
+ "conjunctions-003": {
+  "en": "“So” introduces a result: because it was late, we went home.",
+  "flag": null
+ },
+ "conjunctions-004": {
+  "en": "In a question offering a choice we use “or”: “tea or coffee?”",
+  "flag": null
+ },
+ "conjunctions-005": {
+  "en": "“Although” introduces a concession clause: his youth contrasts with his ability.",
+  "flag": null
+ },
+ "conjunctions-006": {
+  "en": "“Because” introduces a reason clause: the rain was the reason for staying inside. “Although” would show contrast.",
+  "flag": null
+ },
+ "conjunctions-007": {
+  "en": "“Both” pairs with “and”: “both Tom and Jerry”.",
+  "flag": null
+ },
+ "conjunctions-008": {
+  "en": "“Either” pairs with “or”: “either you or I”.",
+  "flag": null
+ },
+ "conjunctions-009": {
+  "en": "“Neither” pairs with “nor”: “neither he nor his brother”.",
+  "flag": null
+ },
+ "conjunctions-010": {
+  "en": "“But” shows contrast: tired, yet he didn't stop. “So” would wrongly show result.",
+  "flag": null
+ },
+ "conjunctions-011": {
+  "en": "“After” introduces a time clause; the past perfect “had finished” shows that action came first. “During” is a preposition.",
+  "flag": null
+ },
+ "conjunctions-012": {
+  "en": "“Until” means “up to the time when”: we waited up to the moment he arrived. “During” is a preposition.",
+  "flag": null
+ },
+ "conjunctions-013": {
+  "en": "“While” links two actions in progress at the same time, typically with the past continuous.",
+  "flag": null
+ },
+ "conjunctions-014": {
+  "en": "“Because” introduces the reason for working hard. “Despite” is a preposition and cannot introduce a clause.",
+  "flag": null
+ },
+ "conjunctions-015": {
+  "en": "“Unless” means “if not”: if you do not study, you will fail.",
+  "flag": null
+ },
+ "conjunctions-016": {
+  "en": "“Not only” pairs with “but also”: “not only clever but also hard-working”.",
+  "flag": null
+ },
+ "conjunctions-017": {
+  "en": "“However + adjective/adverb” means “no matter how”: “However hard he tried…”.",
+  "flag": null
+ },
+ "conjunctions-018": {
+  "en": "“As long as” means “only if, on condition that”: we will go on condition that the weather is good.",
+  "flag": "“As soon as” also gives a fully correct, logical sentence (“We'll go as soon as the weather is good”)."
+ },
+ "conjunctions-019": {
+  "en": "“In case” is a conjunction followed by a clause; “in case of” must be followed by a noun phrase.",
+  "flag": "In standard British English “in case” expresses a precaution, not a condition; here the meaning needs “If it rains, we'll cancel”, so the sentence is unnatural."
+ },
+ "conjunctions-020": {
+  "en": "“Even though” introduces a strong contrast: he was angry, yet he stayed silent. “Even” alone cannot join clauses.",
+  "flag": null
+ },
+ "conjunctions-021": {
+  "en": "“As soon as” means “immediately after”: we started eating the moment he arrived.",
+  "flag": null
+ },
+ "conjunctions-022": {
+  "en": "“Both” pairs with “and”: “both the manager and the staff”.",
+  "flag": null
+ },
+ "conjunctions-023": {
+  "en": "“Nor” later in the sentence pairs with “Neither”: “Neither the cost nor the time…”.",
+  "flag": null
+ },
+ "conjunctions-024": {
+  "en": "“So” introduces a result: being late caused him to miss the start.",
+  "flag": null
+ },
+ "conjunctions-025": {
+  "en": "“Although” introduces a concession clause: tiredness contrasts with finishing the work.",
+  "flag": null
+ },
+ "conjunctions-026": {
+  "en": "“Notwithstanding” is a formal preposition meaning “despite” and is followed by a noun phrase. “Although” would need a full clause.",
+  "flag": null
+ },
+ "conjunctions-027": {
+  "en": "“Because” introduces the reason for resigning: the better offer. “Despite” cannot introduce a clause.",
+  "flag": null
+ },
+ "conjunctions-028": {
+  "en": "“Given” works as a preposition meaning “considering” or “taking into account”, followed by a noun phrase.",
+  "flag": null
+ },
+ "conjunctions-029": {
+  "en": "“Provided (that)” means “on condition that” and introduces a condition clause.",
+  "flag": "The gap is already followed by “that”, so the marked answer gives “Provided that that…”; the correct option would be “Provided”."
+ },
+ "conjunctions-030": {
+  "en": "“As if” introduces a comparison with an imagined situation: he behaved like the owner.",
+  "flag": null
+ },
+ "relatives-001": {
+  "en": "The antecedent “man” is a person and the relative pronoun is the subject of “lives”, so we use “who”.",
+  "flag": null
+ },
+ "relatives-002": {
+  "en": "The antecedent “book” is a thing, so we use “which”; “who” and “whom” are for people.",
+  "flag": null
+ },
+ "relatives-003": {
+  "en": "“Whose” shows possession: the girl's father is a pilot.",
+  "flag": null
+ },
+ "relatives-004": {
+  "en": "The antecedent “house” is a thing, so we use “which”; the preposition “in” stays at the end. “What” cannot follow a noun.",
+  "flag": null
+ },
+ "relatives-005": {
+  "en": "The antecedent “man” is a person and the pronoun is the subject of “can help”, so we use “who”.",
+  "flag": null
+ },
+ "relatives-006": {
+  "en": "The antecedent “film” is a thing in a defining relative clause, so “that” (or “which”) is correct. “What” cannot follow a noun.",
+  "flag": null
+ },
+ "relatives-007": {
+  "en": "The antecedent is a place and the clause is complete without an object (“we met there”), so we use the relative adverb “where”.",
+  "flag": null
+ },
+ "relatives-008": {
+  "en": "After “the reason” we use the relative adverb “why”: “the reason why he left”.",
+  "flag": null
+ },
+ "relatives-009": {
+  "en": "The antecedent is a time and the clause needs an adverbial (“we met then”), so we use “when”.",
+  "flag": null
+ },
+ "relatives-010": {
+  "en": "The relative pronoun is the object of the preposition “to” and refers to a person, so formal English uses “whom”.",
+  "flag": null
+ },
+ "relatives-011": {
+  "en": "After “all” (meaning everything) we use “that”, not “which”; this is a fixed proverb.",
+  "flag": null
+ },
+ "relatives-012": {
+  "en": "After a superlative such as “the best”, “that” is the preferred relative pronoun.",
+  "flag": null
+ },
+ "relatives-013": {
+  "en": "When the antecedent is modified by “only”, “that” is the preferred relative pronoun: “the only thing that matters”.",
+  "flag": null
+ },
+ "relatives-014": {
+  "en": "“That” cannot introduce a non-defining relative clause (after a comma); for people we use “who”.",
+  "flag": null
+ },
+ "relatives-015": {
+  "en": "In a non-defining relative clause (between commas) about a thing, we use “which”, never “that”.",
+  "flag": null
+ },
+ "relatives-016": {
+  "en": "After indefinite pronouns like “everything”, “that” is the preferred relative pronoun.",
+  "flag": null
+ },
+ "relatives-017": {
+  "en": "“Whose” shows possession: the woman's car was stolen.",
+  "flag": null
+ },
+ "relatives-018": {
+  "en": "After “the reason” we use the relative adverb “why”: “the reason why she refused”.",
+  "flag": null
+ },
+ "relatives-019": {
+  "en": "The relative pronoun is the subject of “were” and refers to things after “no”, so “that” is used; “who” is for people.",
+  "flag": null
+ },
+ "relatives-020": {
+  "en": "The clause lacks a subject (“___ is near the coast”), so we need the relative pronoun “which”, not the adverb “where”.",
+  "flag": null
+ },
+ "relatives-021": {
+  "en": "The clause is non-defining (between commas), so “that” is not possible; for a thing we use “which”.",
+  "flag": null
+ },
+ "relatives-022": {
+  "en": "After “the only one”, “that” is the natural relative pronoun; “which” is not used for people.",
+  "flag": null
+ },
+ "relatives-023": {
+  "en": "“The extent to which” is a fixed phrase, based on “to an extent”: “the extent to which the policy worked”.",
+  "flag": null
+ },
+ "relatives-024": {
+  "en": "The clause is non-defining (after a comma) and refers to a person, so we use “who”, not “that”.",
+  "flag": null
+ },
+ "relatives-025": {
+  "en": "In a defining relative clause the pronoun is the object of “make”, so “that” is correct.",
+  "flag": "“Which” is equally correct here (“The point which I want to make”), and the explanation itself says both are possible."
+ },
+ "register-001": {
+  "en": "“Regret to inform” (regret + infinitive) is used to announce bad news formally. “Regret informing” would mean being sorry about something already done.",
+  "flag": null
+ },
+ "register-002": {
+  "en": "“Further to” is a formal letter opening meaning “following” or “with reference to”. “Farther” refers only to physical distance.",
+  "flag": null
+ },
+ "register-003": {
+  "en": "“Please find enclosed” is a fixed formal phrase using the past participle “enclosed”.",
+  "flag": null
+ },
+ "register-004": {
+  "en": "“With regard to” is a formal phrase meaning “concerning”; the singular “regard” is the standard form.",
+  "flag": null
+ },
+ "register-005": {
+  "en": "“Further” means “additional” or “more”: “further information”. “Farther” is only for physical distance.",
+  "flag": null
+ },
+ "register-006": {
+  "en": "“We would be grateful if you could…” is a fixed formal request; “grateful” is followed by an “if” clause here.",
+  "flag": null
+ },
+ "register-007": {
+  "en": "In “look forward to”, “to” is a preposition, so it takes a gerund: “look forward to hearing”.",
+  "flag": null
+ },
+ "register-008": {
+  "en": "The singular subject “The report” takes “recommends”; the following clause uses the subjunctive “be taken”.",
+  "flag": null
+ },
+ "register-009": {
+  "en": "“Notice is hereby given that…” is a fixed formal phrase for official announcements, with the noun “Notice” as subject.",
+  "flag": null
+ },
+ "register-010": {
+  "en": "“Hereby” means “by means of this document” and is standard in legal texts. “Thereby” means “as a result of that”.",
+  "flag": null
+ },
+ "register-011": {
+  "en": "A modal verb like “shall” is followed by the base form; “render something void” means make it invalid.",
+  "flag": null
+ },
+ "register-012": {
+  "en": "“The foregoing provisions” is a legal phrase meaning “the rules stated above”, and “notwithstanding” can follow its noun.",
+  "flag": "Singular “provision” is equally grammatical (“The foregoing provision notwithstanding”); nothing in the sentence requires the plural."
+ },
+ "register-013": {
+  "en": "The subject “We” takes the base form: “We request your prompt attention”, a formal request.",
+  "flag": null
+ },
+ "register-014": {
+  "en": "After “be” we need an adjective: “I should be grateful if…” is a formal British request.",
+  "flag": null
+ },
+ "register-015": {
+  "en": "The plural subject “The findings” takes the base form “accord”; “accord with” means agree with.",
+  "flag": null
+ },
+ "register-016": {
+  "en": "After “Please” the imperative uses the base form: “notify somebody of something” means formally inform them.",
+  "flag": null
+ },
+ "register-017": {
+  "en": "The singular subject “This agreement” takes “enters” in the present simple; “enter into force” means become legally valid.",
+  "flag": "Past simple “entered” also gives a grammatical, natural sentence, so two options are fully correct."
+ },
+ "register-018": {
+  "en": "“In accordance with” is a fixed formal phrase meaning “following” or “as required by”.",
+  "flag": null
+ },
+ "register-019": {
+  "en": "The subject “We” takes the base form: “We write to inform you…” is a formal letter opening.",
+  "flag": "Past simple “wrote” also gives a fully grammatical sentence (referring to an earlier letter), so two options are correct."
+ },
+ "register-020": {
+  "en": "The plural subject “documents” needs the plural verb “are”: “are attached”.",
+  "flag": null
+ }
+}

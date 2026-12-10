@@ -36,6 +36,8 @@ The app fetches `manifest.json` from `https://raw.githubusercontent.com/QuocViet
 
 `node scripts/import-word-atlas.mjs <word-atlas.json>` makes vocabulary questions from [Word Atlas](https://github.com/designfuchen/word-atlas) (`data/word-atlas.json` in that repo) into `packs/vocab-wordatlas-*.json`: definition, synonym, word in context and word form. New kinds: `synonym` and `context`.
 
+`node scripts/import-cozylingo-cloze.mjs <cloze.json>` turns the [CozyLingo](https://github.com/litchixx-ob/cozylingo-open) grammar bank (`data/cloze.json`) into `packs/grammar-cozylingo-*.json`. English explanations and review flags come from `scripts/data/cozylingo-cloze-en.json`; flagged questions are left out, and the script fails if a question has no English explanation. New kind: `gapFill` (tense questions use the existing `tense`).
+
 ## Sources
 
 See [CREDITS.md](CREDITS.md). Only add material whose licence allows use in a commercial app, and record its source and licence there.
